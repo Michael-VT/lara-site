@@ -33,6 +33,280 @@
  */
 export const journalPosts = [
 	{
+		slug: 'mercerized-cotton-crochet',
+		tagKey: 'journal_tagMaterials',
+		date: '2026-11-17',
+		readMinutes: 5,
+		title: {
+			en: 'Mercerised cotton: why I love crocheting with it',
+			pt: 'Algodão mercerizado: porque gosto de crochear com ele',
+			ru: 'Мерсеризованный хлопок: почему я люблю вязать из него крючком',
+			uk: 'Мерсеризована бавовна: чому я люблю в’язати з неї гачком'
+		},
+		excerpt: {
+			en: 'The properties of the yarn, choosing a hook and a handmade summer set - the personal experience of Larise.',
+			pt: 'As propriedades do fio, a escolha do crochê e um conjunto de verão feito à mão - a experiência pessoal de Larise.',
+			ru: 'Свойства нити, выбор крючка и летний комплект ручной работы - личный опыт мастерицы Larise.',
+			uk: 'Властивості нитки, вибір гачка і літній комплект ручної роботи - особистий досвід майстрині Larise.'
+		},
+		body: [
+			{
+				type: 'p',
+				text: {
+					en: 'Every new piece of mine begins with choosing the yarn. Sometimes the colour inspires me, sometimes an interesting pattern. And sometimes it is enough to take a little ball of yarn in my hands to imagine the future piece.',
+					pt: 'Cada trabalho novo começa para mim com a escolha do fio. Às vezes inspira-me a cor, às vezes um padrão interessante. E há vezes em que basta pegar num novelo de fio para imaginar a peça futura.',
+					ru: 'Каждая новая работа для меня начинается с выбора нити. Иногда вдохновляет цвет, иногда - интересный узор. А бывает, достаточно взять в руки моточек пряжи, чтобы представить будущую вещь.',
+					uk: 'Кожна нова робота для мене починається з вибору нитки. Іноді надихає колір, іноді - цікавий візерунок. А буває, достатньо взяти в руки моточок пряжі, щоб уявити майбутню річ.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'A special place in my work belongs to mercerised cotton. I love its smooth surface, its delicate sheen, and how expressively it looks in openwork crochet.',
+					pt: 'Um lugar especial no meu trabalho pertence ao algodão mercerizado. Amo a sua superfície lisa, o brilho delicado e a forma expressiva como se destaca no croché rendado.',
+					ru: 'Особое место в моём творчестве занимает мерсеризованный хлопок. Я люблю его гладкую поверхность, деликатный блеск и то, как выразительно он смотрится в ажурном вязании крючком.',
+					uk: 'Особливе місце в мо’й творчості посідає мерсеризована бавовна. Я люблю її гладку поверхню, делікатний блиск і те, як виразно вона виглядає в ажурному в’язанні гачком.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'What is mercerised cotton?',
+					pt: 'O que é o algodão mercerizado?',
+					ru: 'Что такое мерсеризованный хлопок?',
+					uk: 'Що таке мерсеризована бавовна?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Mercerised cotton is natural cotton that has undergone a special treatment. The method is named after the English chemist John Mercer, who proposed it in the 19th century. During the treatment the fibres are exposed to an alkali solution and then thoroughly washed.',
+					pt: 'O algodão mercerizado é um algodão natural que passou por um tratamento especial. O método tem o nome do químico inglês John Mercer, que o propôs no século XIX. Durante o tratamento as fibras são expostas a uma solução alcalina e depois cuidadosamente lavadas.',
+					ru: 'Мерсеризованный хлопок - это натуральный хлопок, прошедший специальную обработку. Метод назван в честь английского химика Джона Мерсера, предложившего его в XIX веке. При обработке волокна воздействуют щелочным раствором, затем тщательно промывают.',
+					uk: 'Мерсеризована бавовна - це натуральна бавовна, що пройшла спеціальну обробку. Метод названо на честь англійського хіміка Джона Мерсера, який запропонував його в XIX столітті. При обробці волокна обробляють лужним розчином, потім ретельно промивають.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'This treatment can strengthen the fibre, improve how it takes dyes, and give the yarn its characteristic soft sheen. At the same time, the material remains cotton.',
+					pt: 'Este tratamento pode reforçar a fibra, melhorar a fixação dos corantes e dar ao fio o seu brilho suave característico. Ao mesmo tempo, o material continua a ser algodão.',
+					ru: 'Такая обработка может повысить прочность волокна, улучшить восприятие красителей и придать нити характерный мягкий блеск. При этом материал остаётся хлопком.',
+					uk: 'Така обробка може підвищити міцність волокна, поліпшити сприйняття барвників і надати нитці характерний м’який блиск. При цьому матеріал залишається бавовною.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/mercerized-cotton-crochet/01-limol-yarn-label.webp',
+				width: 1152,
+				height: 1536,
+				alt: {
+					en: 'Limol yarn label',
+					pt: 'Etiqueta do fio Limol',
+					ru: 'Этикетка пряжи Limol',
+					uk: 'Етикетка пряжі Limol'
+				},
+				caption: {
+					en: 'The label of the Portuguese Limol yarn: 100% mercerised cotton, 50 g / 334 m.',
+					pt: 'A etiqueta do fio português Limol: 100% algodão mercerizado, 50 g / 334 m.',
+					ru: 'Этикетка португальской пряжи Limol: 100% мерсеризованный хлопок, 50 г / 334 м.',
+					uk: 'Етикетка португальської пряжі Limol: 100% мерсеризована бавовна, 50 г / 334 м.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'How is it different from ordinary cotton?',
+					pt: 'Em que se diferencia do algodão comum?',
+					ru: 'Чем он отличается от обычного хлопка?',
+					uk: 'Чим він відрізняється від звичайної бавовни?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'An ordinary cotton thread often looks matte, while a mercerised one is smoother and slightly silky. It beautifully highlights the small details of crochet: arches, petals, round motifs and lace edging.',
+					pt: 'Um fio de algodão comum muitas vezes parece fosco, enquanto o mercerizado é mais liso e levemente sedoso. Realça com beleza os pequenos detalhes do croché: arcos, pétalas, motivos redondos e bordas rendadas.',
+					ru: 'Обычная хлопковая нить часто выглядит матовой, а мерсеризованная - более гладкой и слегка шелковистой. Она особенно красиво подчёркивает мелкие детали вязания: арочки, лепестки, круглые мотивы и кружевную кайму.',
+					uk: 'Звичайна бавовняна нитка часто виглядає матовою, а мерсеризована - більш гладкою і трохи шовковистою. Вона особливо гарно підкреслює дрібні деталі в’язання: арочки, пелюстки, круглі мотиви і мереживну облямівку.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'But the properties of the finished piece depend not only on mercerisation: the thickness of the yarn, its twist, the chosen pattern and the knitting tension all matter.',
+					pt: 'Mas as propriedades da peça acabada dependem não só da mercerização: importam a espessura do fio, a sua torção, o padrão escolhido e a tensão do trabalho.',
+					ru: 'Но свойства готовой вещи зависят не только от мерсеризации: важны толщина пряжи, её крутка, выбранный узор и плотность вязания.',
+					uk: 'Але властивості готової речі залежать не тільки від мерсеризації: важливі товщина пряжі, її скрутка, обраний візерунок і щільність в’язання.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'What can you crochet with it?',
+					pt: 'O que se pode crochear com ele?',
+					ru: 'Какие изделия можно связать крючком?',
+					uk: 'Які вироби можна зв’язати гачком?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Mercerised cotton makes lovely openwork tops and blouses, skirts, light dresses, little bags, collars, doilies and other decorative pieces. For clothing I try to choose a soft, pliable fabric, while for a small bag I sometimes pick a denser crochet so it holds its shape better.',
+					pt: 'Com algodão mercerizado fazem-se tops e blusas rendados, saias, vestidos leves, bolsinhas, colarinhos, naperons e outras peças decorativas. Para roupa procuro escolher um tecido macio e maleável, enquanto para uma bolsa pequena às vezes opto por um croché mais denso, para que conserve melhor a forma.',
+					ru: 'Из мерсеризованного хлопка получаются ажурные кофточки и топы, юбки, лёгкие платья, сумочки, воротнички, салфетки и другие декоративные вещи. Для одежды я стараюсь подобрать мягкое, пластичное полотно, а для сумочки иногда выбираю более плотное вязание, чтобы она лучше держала форму.',
+					uk: 'З мерсеризованої бавовни виходять ажурні кофточки і топи, спідниці, легкі сукні, сумочки, коміри, серветки та інші декоративні речі. Для одягу я намагаюся підібрати м’яке, пластичне полотно, а для сумочки іноді обираю щільніше в’язання, щоб вона краще тримала форму.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'My experience: a summer set',
+					pt: 'A minha experiência: um conjunto de verão',
+					ru: 'Мой опыт: летний комплект',
+					uk: 'Мій досвід: літній комплект'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'For a white openwork blouse and skirt I used the Portuguese Limol yarn, 100% mercerised cotton. The label I kept says: PT 12 / ES 8, colour 66, 50 g and 334 m of yarn.',
+					pt: 'Para uma blusa branca rendada e uma saia usei o fio português Limol, 100% algodão mercerizado. A etiqueta que guardei indica: PT 12 / ES 8, cor 66, 50 g e 334 m de fio.',
+					ru: 'Для белой ажурной кофточки и юбки я использовала португальскую пряжу Limol из 100% мерсеризованного хлопка. На сохранившейся этикетке указано: PT 12 / ES 8, цвет 66, 50 г и 334 м нити.',
+					uk: 'Для білої ажурної кофточки і спідниці я використала португальську пряжу Limol зі 100% мерсеризованої бавовни. На збереженій етикетці вказано: PT 12 / ES 8, колір 66, 50 г і 334 м нитки.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The blouse is crocheted from round openwork motifs, and the skirt is decorated with a lace pattern with a wavy edge. A small crocheted bag completed the summer look. I love that the pieces go together, even though each has its own pattern.',
+					pt: 'A blusa é feita de motivos rendados redondos, e a saia é decorada com um padrão de renda com barra ondulada. Uma pequena bolsa em croché completou o look de verão. Gosto do facto de as peças combinarem entre si, embora cada uma tenha o seu próprio desenho.',
+					ru: 'Кофточка связана из круглых ажурных мотивов, а юбку украшает кружевной узор с волнистым краем. Небольшая вязаная сумочка из мерсеризованного хлопка дополнила летний образ. Мне нравится, что вещи сочетаются между собой, хотя у каждой - собственный рисунок.',
+					uk: 'Кофточка зв’язана з круглих ажурних мотивів, а спідницю прикрашає мереживний візерунок із хвильлястим краєм. Невелика в’язана сумочка з мерсеризованої бавовни доповнила літній образ. Мені подобається, що речі поєднуються між собою, хоча в кожної - власний малюнок.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'When you look at the finished set, it is hard to believe it all began with an ordinary thread and a few first little loops.',
+					pt: 'Quando olhamos para o conjunto acabado, é difícil acreditar que tudo começou com um fio comum e as primeiras argolinhas.',
+					ru: 'Когда смотришь на готовый комплект, трудно поверить, что всё начиналось с обычной нити и нескольких первых петелек.',
+					uk: 'Коли дивишся на готовий комплект, важко повірити, що все починалося зі звичайної нитки і кількох перших петельок.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/mercerized-cotton-crochet/02-summer-outfit.webp',
+				linkPath: '/products/crochet-cotton-skirt-and-bag-set/',
+				width: 1152,
+				height: 1536,
+				alt: {
+					en: 'Summer set by Larise: openwork blouse, skirt and bag',
+					pt: 'Conjunto de verão de Larise: blusa rendada, saia e bolsa',
+					ru: 'Летний комплект Larise: ажурная кофточка, юбка и сумочка',
+					uk: 'Літній комплект Larise: ажурна кофточка, спідниця і сумочка'
+				},
+				caption: {
+					en: 'My handmade summer set: an openwork blouse, skirt and bag crocheted from mercerised cotton. Photo from the Larise archive.',
+					pt: 'O meu conjunto de verão feito à mão: blusa rendada, saia e bolsa em croché de algodão mercerizado. Fotografia do arquivo Larise.',
+					ru: 'Мой летний комплект ручной работы: ажурная кофточка, юбка и сумочка, связанные крючком из мерсеризованного хлопка. Фото из архива Larise.',
+					uk: 'Мій літній комплект ручної роботи: ажурна кофточка, спідниця і сумочка, зв’язані гачком з мерсеризованої бавовни. Фото з архіву Larise.'
+				}
+			},
+			{
+				type: 'link',
+				path: '/products/crochet-cotton-skirt-and-bag-set/',
+				text: {
+					en: 'View the summer set in the catalogue →',
+					pt: 'Ver o conjunto de verão no catálogo →',
+					ru: 'Посмотреть летний комплект в галерее →',
+					uk: 'Переглянути літній комплект у каталозі →'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'How to choose a hook and check your tension',
+					pt: 'Como escolher o crochê e verificar a tensão',
+					ru: 'Как выбрать крючок и проверить плотность?',
+					uk: 'Як вибрати гачок і перевірити щільність?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The hook size affects the character of the fabric. One that is too small can make the crochet tight and stiff, and one that is too large - loose. So before a big project I advise crocheting a sample with your chosen pattern, washing and drying it the way you plan to care for the finished piece, and then checking the measurements.',
+					pt: 'O tamanho do crochê afecta o carácter do tecido. Um demasiado pequeno pode tornar o trabalho apertado e rígido, e um demasiado grande - frouxo. Por isso, antes de um trabalho grande aconselho a fazer uma amostra com o padrão escolhido, lavá-la e secá-la da forma como planeia cuidar da peça acabada e depois verificar as medidas.',
+					ru: 'Размер крючка влияет на характер полотна. Слишком маленький может сделать вязание тугим и жёстким, а слишком большой - рыхлым. Поэтому перед большой работой я советую связать образец выбранным узором, постирать и высушить его так, как планируется ухаживать за готовой вещью, а затем проверить размеры.',
+					uk: 'Розмір гачка впливає на характер полотна. Занадто маленький може зробити в’язання тугою і жорсткою, а занадто великий - пухкою. Тому перед великою роботою я раджу зв’язати зразок обраним візерунком, випрати і висушити його так, як плануєте доглядати за готовою річчю, а потім перевірити розміри.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'This is especially important for blouses and skirts: the fit depends on the tension. I will tell you more about this in a separate article about crochet tension.',
+					pt: 'Isto é especialmente importante para blusas e saias: o caimento depende da tensão. Contarei mais sobre isto num artigo separado sobre a tensão do croché.',
+					ru: 'Особенно это важно для кофточек и юбок: от плотности зависит посадка изделия. Подробнее об этом я расскажу в отдельной статье о плотности вязания крючком.',
+					uk: 'Особливо це важливо для кофточок і спідниць: від щільності залежить посадка виробу. Детальніше про це я розповім в окремій статті про щільність в’язання гачком.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Caring for the pieces',
+					pt: 'Os cuidados com as peças',
+					ru: 'Уход за изделиями',
+					uk: 'Догляд за виробами'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Always check the label of your particular yarn. For delicate openwork pieces I prefer gentle washing, without strong rubbing or wringing. After washing I smooth the fabric out and dry it flat, to preserve the shape of the pattern.',
+					pt: 'Consulte sempre a etiqueta do seu fio em particular. Para peças rendadas delicadas prefiro uma lavagem suave, sem esfregar nem torcer com força. Depois de lavar, aliso o tecido e seco-o estendido, para preservar a forma do padrão.',
+					ru: 'Всегда стоит сверяться с этикеткой конкретной пряжи. Для тонких ажурных изделий я предпочитаю бережную стирку, без сильного трения и выкручивания. После стирки расправляю полотно и сушу в разложенном виде, чтобы сохранить форму узора.',
+					uk: 'Завжди варто звірятися з етикеткою конкретної пряжі. Для тонких ажурних виробів я надаю перевагу делікатному пранню, без сильного тертя і викручування. Після прання розправляю полотно і сушу в розкладеному вигляді, щоб зберегти форму візерунка.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The Limol label I kept says washing at up to 40 °C. However, a finished piece with decorative details may need more delicate care.',
+					pt: 'A etiqueta do Limol que guardei indica lavagem até 40 °C. No entanto, uma peça acabada com detalhes decorativos pode exigir cuidados mais delicados.',
+					ru: 'На этикетке Limol, которую я сохранила, указана стирка при температуре до 40 °C. Однако для готовой вещи с декоративными деталями может потребоваться более деликатный уход.',
+					uk: 'На етикетці Limol, яку я зберегла, вказано прання при температурі до 40 °C. Однак для готової речі з декоративними деталями може знадобитися делікатніший догляд.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Instead of a conclusion',
+					pt: 'Em vez de conclusão',
+					ru: 'Вместо заключения',
+					uk: 'Замість висновку'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'For me, crochet is a way to try new patterns and create pieces with their own character. Mercerised cotton helps the beauty of an openwork pattern unfold, and every finished piece reminds me how much joy an ordinary thread can bring.',
+					pt: 'Para mim, o croché é uma forma de experimentar novos padrões e criar peças com carácter próprio. O algodão mercerizado ajuda a revelar a beleza do desenho rendado, e cada peça acabada recorda-me quanta alegria pode trazer um fio comum.',
+					ru: 'Для меня вязание крючком - возможность пробовать новые узоры и создавать вещи со своим характером. Мерсеризованный хлопок помогает раскрыть красоту ажурного рисунка, а каждая готовая работа напоминает, сколько радости может принести обычная нить.',
+					uk: 'Для мене в’язання гачком - можливість пробувати нові візерунки і створювати речі зі своїм характером. Мерсеризована бавовна допомагає розкрити красу ажурного малюнка, а кожна готова робота нагадує, скільки радості може принести звичайна нитка.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Thank you for stopping by my Larise workshop! With warmth, Larisa',
+					pt: 'Obrigada por passar pelo meu ateliê Larise! Com carinho, Larisa',
+					ru: 'Спасибо, что заглянули в мою творческую мастерскую Larise! С теплом, Лариса',
+					uk: 'Дякую, що заглянули в мою творчу майстерню Larise! З теплом, Лариса'
+				}
+			}
+		]
+	},
+	{
 		slug: 'two-princesses-bracelets',
 		tagKey: 'journal_tagWorkshop',
 		date: '2026-11-13',
