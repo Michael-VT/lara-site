@@ -4,7 +4,7 @@
  *   | { type: 'h2', text: import('$lib/schemas/product.js').LocalizedText }
  *   | {
  *       type: 'img',
- *       src: string,
+ *       src: string | import('$lib/schemas/product.js').LocalizedText,
  *       width: number,
  *       height: number,
  *       alt: import('$lib/schemas/product.js').LocalizedText,
@@ -33,6 +33,883 @@
  */
 export const journalPosts = [
 	{
+		slug: 'crochet-gauge-and-tension',
+		featured: true,
+		tagKey: 'journal_tagWorkshop',
+		date: '2026-12-01',
+		readMinutes: 6,
+		title: {
+			en: 'Crochet gauge: how yarn tension affects the beauty of your work',
+			pt: 'Densidade do crochet: como a tensão do fio influencia a beleza da peça',
+			ru: 'Плотность вязания крючком: как натяжение нити влияет на красоту изделия',
+			uk: "Щільність в'язання гачком: як натяг нитки впливає на красу виробу"
+		},
+		excerpt: {
+			en: 'Practical tips for beginners and my personal experience - Larisa, Larise creative studio',
+			pt: 'Conselhos práticos para principiantes e a minha experiência pessoal - Larisa, atelier criativo Larise',
+			ru: 'Практические советы начинающим и мой личный опыт - Лариса, творческая мастерская Larise.',
+			uk: 'Практичні поради для початківців і мій особистий досвід - Лариса, творча майстерня Larise'
+		},
+		body: [
+			{
+				type: 'p',
+				text: {
+					en: 'Crochet is a wonderful craft. A simple thread gradually becomes beautiful patterns, openwork fabrics and all kinds of creations. But why do two crocheters using the same yarn, hook and pattern sometimes achieve different dimensions? One reason is gauge.',
+					pt: 'Fazer crochet é uma atividade fascinante. A partir de um simples fio vão surgindo belos motivos, trabalhos rendados e peças muito variadas. Mas porque é que duas pessoas, utilizando o mesmo fio, a mesma agulha e o mesmo esquema, obtêm por vezes dimensões diferentes? Uma das razões é a densidade do crochet.',
+					ru: 'Вязание крючком - удивительное занятие. Из обычной нити постепенно появляются красивые узоры, ажурные полотна и самые разнообразные изделия. Но почему две мастерицы, используя одинаковую пряжу, один крючок и одну схему, иногда получают разные размеры? Одна из причин - плотность вязания.',
+					uk: "В'язання гачком - дивовижне заняття. Зі звичайної нитки поступово народжуються красиві візерунки, ажурні полотна та найрізноманітніші вироби. Але чому дві майстрині, використовуючи однакову пряжу, той самий гачок і схему, іноді отримують різні розміри? Одна з причин - щільність в'язання."
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/crochet-gauge-and-tension/01-crochet-process.webp',
+				linkPath: '/products/lace-phone-pouch/',
+				width: 717,
+				height: 1536,
+				alt: {
+					en: 'The Olya-la lace bag in progress',
+					pt: 'Mala rendada Olya-la em execução',
+					ru: 'Ажурная сумочка «Оля-ля» в процессе вязания',
+					uk: "Ажурна сумочка «Оля-ля» у процесі в'язання"
+				},
+				caption: {
+					en: 'The Olya-la lace bag in progress: dense and airy elements come together in one pattern. Photo from my studio.',
+					pt: 'A mala rendada «Olya-la» em execução: elementos compactos e abertos combinam-se no mesmo motivo. Fotografia do meu atelier.',
+					ru: 'Ажурная сумочка «Оля-ля» в процессе работы: в одном узоре сочетаются плотные и воздушные элементы. Фото из моей мастерской.',
+					uk: 'Ажурна сумочка «Оля-ля» у процесі роботи: в одному візерунку поєднуються щільні та повітряні елементи. Фото з моєї майстерні.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'What is crochet gauge?',
+					pt: 'O que é a densidade do crochet?',
+					ru: 'Что такое плотность вязания?',
+					uk: "Що таке щільність в'язання?"
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Gauge is the number of stitches and rows in a given area of fabric. It is usually specified for a **10 × 10 cm** square. For example, **20 stitches × 12 rows = 10 × 10 cm** means that 20 stitches fit across ten centimetres and 12 rows fit vertically.',
+					pt: 'A densidade é o número de pontos e carreiras numa determinada área do trabalho. Normalmente indica-se para um quadrado de **10 × 10 cm**. Por exemplo, **20 pontos × 12 carreiras = 10 × 10 cm** significa que cabem 20 pontos em dez centímetros de largura e 12 carreiras em altura.',
+					ru: 'Плотность вязания - количество петель (или столбиков) и рядов на определённом участке полотна. Обычно её указывают для квадрата **10 × 10 см**. Например, запись **20 столбиков × 12 рядов = 10 × 10 см** означает, что на десяти сантиметрах по ширине помещается 20 столбиков, а по высоте - 12 рядов.',
+					uk: "Щільність в'язання - кількість петель (або стовпчиків) і рядів на певній ділянці полотна. Зазвичай її зазначають для квадрата **10 × 10 см**. Наприклад, запис **20 стовпчиків × 12 рядів = 10 × 10 см** означає, що на десяти сантиметрах завширшки вміщується 20 стовпчиків, а заввишки - 12 рядів."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'These figures depend on the yarn, hook size, pattern and individual crochet technique. That is why I always check my gauge before starting a large project.',
+					pt: 'Estes valores dependem do fio, do tamanho da agulha, do motivo e da forma individual de fazer crochet. Por isso, verifico sempre a minha densidade antes de iniciar uma peça grande.',
+					ru: 'Эти цифры зависят от пряжи, размера крючка, узора и манеры вязания. Поэтому перед большим изделием я обязательно проверяю свою плотность.',
+					uk: "Ці показники залежать від пряжі, розміру гачка, візерунка та індивідуальної манери в'язання. Тому перед початком великого виробу я обов'язково перевіряю свою щільність."
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Yarn tension and gauge are not the same',
+					pt: 'A tensão do fio e a densidade não são a mesma coisa',
+					ru: 'Натяжение нити и плотность - не одно и то же',
+					uk: 'Натяг нитки та щільність - не одне й те саме'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Tension is how tightly we hold the working yarn. Gauge is the result: the number of stitches and rows in a given area. Tight tension often produces smaller stitches; looser tension produces larger ones. Hook size, stitch height and yarn characteristics also affect the result.',
+					pt: 'A tensão corresponde à força com que seguramos o fio de trabalho. A densidade é o resultado: quantos pontos e carreiras cabem numa determinada área. Uma tensão elevada tende a produzir pontos menores; uma tensão mais solta, pontos maiores. O tamanho da agulha, a altura dos pontos e as características do fio também influenciam o resultado.',
+					ru: 'Натяжение - это то, насколько сильно мы удерживаем рабочую нить. Плотность - результат: сколько петель и рядов получается на заданной площади. При сильном натяжении петли часто становятся мельче; при свободном - крупнее. Но на размер также влияют крючок, высота петель и особенности нити.',
+					uk: 'Натяг - це те, наскільки сильно ми утримуємо робочу нитку. Щільність - результат: скільки петель і рядів виходить на заданій площі. За сильного натягу петлі часто стають меншими, за вільного - більшими. Але на розмір також впливають гачок, висота петель та особливості нитки.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'For me, the key is to **choose a gauge suited to the yarn and pattern**, then keep the stitches even throughout the work.',
+					pt: 'Para mim, o essencial é **adaptar a densidade ao fio e ao motivo** e manter os pontos uniformes ao longo do trabalho.',
+					ru: 'Для меня главное - **подбирать плотность под нитки и узор**, а затем поддерживать равномерность петель в ходе работы.',
+					uk: 'Для мене головне - **добирати щільність відповідно до ниток і візерунка**, а потім підтримувати рівномірність петель упродовж роботи.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/crochet-gauge-and-tension/02-crochet-closeup.webp',
+				width: 1280,
+				height: 1380,
+				alt: {
+					en: 'Close-up of stitches and a 1.00 mm hook',
+					pt: 'Pormenor dos pontos e da agulha de 1,00 mm',
+					ru: 'Крупный план петель и крючка 1,00 мм',
+					uk: 'Петлі та гачок 1,00 мм крупним планом'
+				},
+				caption: {
+					en: 'The beginning of the lace pattern for the Olya-la bag: individual stitches and the 1.00 mm hook are visible.',
+					pt: 'Início do motivo rendado da mala «Olya-la»: podem observar-se os pontos individuais e a agulha de 1,00 mm.',
+					ru: 'Начало ажурного узора для сумочки «Оля-ля»: здесь можно рассмотреть отдельные петли и крючок 1,00 мм.',
+					uk: 'Початок ажурного візерунка для сумочки «Оля-ля»: тут можна роздивитися окремі петлі та гачок 1,00 мм.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Different projects need different gauges',
+					pt: 'Peças diferentes exigem densidades diferentes',
+					ru: 'Для разных изделий нужна разная плотность',
+					uk: 'Для різних виробів потрібна різна щільність'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**Lace top.** I want the pattern to open up beautifully while the fabric remains soft and flexible.',
+					pt: '**Blusa rendada.** Quero que o motivo se destaque e que o tecido permaneça macio e flexível.',
+					ru: '**Ажурная кофточка.** Хочется, чтобы узор раскрылся, а полотно оставалось мягким и пластичным.',
+					uk: "**Ажурна кофтинка.** Хочеться, щоб візерунок розкрився, а полотно залишалося м'яким і пластичним."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**Summer bucket hat.** Shape matters: some designs benefit from a denser fabric.',
+					pt: '**Chapéu de verão.** É importante ter em conta a forma: alguns modelos beneficiam de um tecido mais compacto.',
+					ru: '**Летняя панамка.** Важно учитывать форму: некоторым моделям подходит более плотное полотно.',
+					uk: '**Літня панамка.** Важливо враховувати форму: деяким моделям підходить щільніше полотно.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**Bag.** Gauge depends on construction. A lace design can be airy, while a structured bag needs firmer sides.',
+					pt: '**Mala.** A densidade depende da construção. Um modelo rendado pode ser leve e aberto, enquanto uma mala estruturada precisa de paredes mais firmes.',
+					ru: '**Сумочка.** Плотность зависит от конструкции. Ажурная модель может быть воздушной, а для плотной сумки нужны более устойчивые стенки.',
+					uk: '**Сумочка.** Щільність залежить від конструкції. Ажурна модель може бути повітряною, а для щільної сумки потрібні стійкіші стінки.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'There is no single correct gauge for every project. What matters is finding the right one for your creation.',
+					pt: 'Não existe uma única densidade correta para todas as peças. O importante é encontrar a adequada ao seu projeto.',
+					ru: 'Единственной «правильной» плотности для всех вещей нет. Важно, чтобы она подходила именно вашему изделию.',
+					uk: 'Єдиної правильної щільності для всіх речей немає. Важливо, щоб вона підходила саме вашому виробу.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Why I always start with a swatch',
+					pt: 'Porque começo sempre por uma amostra',
+					ru: 'Почему я всегда начинаю с образца',
+					uk: 'Чому я завжди починаю зі зразка'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Before crocheting a new top, skirt or other item, I make a swatch in the chosen pattern. I observe how the yarn behaves, measure the result and calculate the number of stitches and rows based on the dimensions in centimetres.',
+					pt: 'Antes de fazer uma nova blusa, saia ou outra peça, faço uma amostra do motivo escolhido. Observo o comportamento do fio, meço o resultado e calculo o número de pontos e carreiras a partir das dimensões em centímetros.',
+					ru: 'Прежде чем вязать новую кофточку, юбку или другое изделие, я делаю образец выбранного узора. Смотрю, как ведёт себя нить, измеряю результат и рассчитываю количество петель и рядов в сантиметрах.',
+					uk: "Перш ніж в'язати нову кофтинку, спідницю чи інший виріб, я роблю зразок обраного візерунка. Дивлюся, як поводиться нитка, вимірюю результат і розраховую кількість петель та рядів за розмірами в сантиметрах."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Sometimes I realise during the work that something needs changing. I may unravel it and start again. For me, **accuracy and neatness** matter most, even if they take more time. I encourage beginners not to be afraid of reworking a piece: it is part of learning.',
+					pt: 'Por vezes, durante o trabalho, percebo que é necessário alterar alguma coisa. Posso então desmanchar o trabalho e começar de novo. Para mim, o mais importante é a **precisão e o cuidado**, mesmo que seja necessário mais tempo. Aconselho também quem está a começar a não ter medo de refazer: faz parte da aprendizagem.',
+					ru: 'Иногда уже в процессе становится ясно, что нужно что-то изменить. Тогда я могу распустить работу и начать сначала. Для меня главное - **правильность и аккуратность**, даже если на это потребуется больше времени. Начинающим мастерицам я тоже советую не бояться переделывать: это часть обучения.',
+					uk: 'Іноді вже в процесі стає зрозуміло, що потрібно щось змінити. Тоді я можу розпустити роботу й почати спочатку. Для мене головне - **правильність та акуратність**, навіть якщо це потребуватиме більше часу. Майстриням-початківцям я також раджу не боятися переробляти: це частина навчання.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'How to measure crochet gauge: step by step',
+					pt: 'Como medir a densidade do crochet: passo a passo',
+					ru: 'Как измерить плотность вязания: пошагово',
+					uk: "Як виміряти щільність в'язання: покроково"
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '1. **Use the same yarn and hook** you will use for the project.',
+					pt: '1. **Utilize o mesmo fio e a mesma agulha** que vai usar na peça.',
+					ru: '1. **Возьмите ту же пряжу и крючок**, которыми будете вязать изделие.',
+					uk: "1. **Візьміть ту саму пряжу й гачок**, якими в'язатимете виріб."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '2. **Make a swatch** in the chosen pattern, preferably about 15 × 15 cm, so you can measure the centre without including the edges.',
+					pt: '2. **Faça uma amostra** com o motivo escolhido, de preferência com cerca de 15 × 15 cm, para poder medir o centro sem incluir os bordos.',
+					ru: '2. **Свяжите образец** выбранным узором, желательно около 15 × 15 см: так удобнее измерять середину, не захватывая края.',
+					uk: "2. **Зв'яжіть зразок** обраним візерунком, бажано приблизно 15 × 15 см: так зручніше вимірювати середину, не захоплюючи краї."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '3. **Prepare the swatch.** For clothing, wash and dry it as you would the finished garment, then lay it flat without stretching.',
+					pt: '3. **Prepare a amostra.** Para vestuário, é útil lavá-la e secá-la como fará com a peça acabada; depois, coloque-a numa superfície plana sem a esticar.',
+					ru: '3. **Подготовьте образец.** Для одежды полезно постирать и высушить его так, как будете ухаживать за готовой вещью; затем разложить без растягивания.',
+					uk: '3. **Підготуйте зразок.** Для одягу корисно випрати й висушити його так, як доглядатимете за готовою річчю; потім розкласти, не розтягуючи.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '4. **Measure the central 10 × 10 cm area.** Count stitches across and rows vertically.',
+					pt: '4. **Meça a zona central de 10 × 10 cm.** Conte os pontos na largura e as carreiras na altura.',
+					ru: '4. **Измерьте центральный участок 10 × 10 см.** Посчитайте столбики по ширине и ряды по высоте.',
+					uk: '4. **Виміряйте центральну ділянку 10 × 10 см.** Порахуйте стовпчики за шириною та ряди за висотою.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '5. **Record the result** and use it in your calculations. For lace patterns, counting complete pattern repeats can be easier.',
+					pt: '5. **Registe o resultado** e utilize-o nos cálculos. Nos motivos rendados, por vezes é mais fácil contar as repetições completas do motivo.',
+					ru: '5. **Запишите результат** и используйте его в расчётах. В ажурных узорах иногда удобнее считать целые раппорты рисунка.',
+					uk: '5. **Запишіть результат** і використовуйте його в розрахунках. В ажурних візерунках іноді зручніше рахувати цілі рапорти.'
+				}
+			},
+			{
+				type: 'img',
+				src: {
+					en: '/images/journal/crochet-gauge-and-tension/03-gauge-guide-en.webp',
+					pt: '/images/journal/crochet-gauge-and-tension/03-gauge-guide-pt.webp',
+					ru: '/images/journal/crochet-gauge-and-tension/03-gauge-guide-ru.webp',
+					uk: '/images/journal/crochet-gauge-and-tension/03-gauge-guide-uk.webp'
+				},
+				width: 1280,
+				height: 853,
+				alt: {
+					en: 'Crochet gauge measurement guide',
+					pt: 'Guia de medição da densidade do crochet',
+					ru: 'Схема измерения плотности вязания',
+					uk: "Схема вимірювання щільності в'язання"
+				},
+				caption: {
+					en: 'Teaching illustration: central 10 × 10 cm area. The 22 stitches and 14 rows are an illustrative example, not measurements of the pictured swatch.',
+					pt: 'Ilustração didática: zona central de 10 × 10 cm. Os 22 pontos e as 14 carreiras são um exemplo ilustrativo, não uma medição da amostra representada.',
+					ru: 'Учебная иллюстрация: центральный участок 10 × 10 см. Числа 22 петли и 14 рядов приведены как условный пример, а не измерение изображённого образца.',
+					uk: 'Навчальна ілюстрація: центральна ділянка 10 × 10 см. Числа 22 петлі та 14 рядів наведено як умовний приклад, а не як вимірювання зображеного зразка.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Example stitch calculation',
+					pt: 'Exemplo de cálculo dos pontos',
+					ru: 'Пример расчёта петель',
+					uk: 'Приклад розрахунку петель'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Suppose your swatch has **22 stitches per 10 cm** and your desired piece is **40 cm** wide.',
+					pt: 'Suponhamos que a amostra tem **22 pontos em 10 cm** e que a largura pretendida é de **40 cm**.',
+					ru: 'Допустим, образец показал **22 столбика на 10 см**, а нужная ширина детали - **40 см**.',
+					uk: 'Припустімо, зразок показав **22 стовпчики на 10 см**, а потрібна ширина деталі - **40 см**.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**22 ÷ 10 = 2.2 stitches per centimetre.**',
+					pt: '**22 ÷ 10 = 2,2 pontos por centímetro.**',
+					ru: '**22 ÷ 10 = 2,2 столбика на сантиметр.**',
+					uk: '**22 ÷ 10 = 2,2 стовпчика на сантиметр.**'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**2.2 × 40 = 88 stitches.**',
+					pt: '**2,2 × 40 = 88 pontos.**',
+					ru: '**2,2 × 40 = 88 столбиков.**',
+					uk: '**2,2 × 40 = 88 стовпчиків.**'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'You will need approximately 88 stitches. If the pattern has a repeat, adjust the stitch count to accommodate it, adding symmetry and edge stitches where necessary. For clothing, also allow for ease.',
+					pt: 'Serão necessários aproximadamente 88 pontos. Se o motivo tiver uma repetição, ajuste o número de pontos a essa repetição, acrescentando, se necessário, pontos de simetria e de bordo. No vestuário, tenha também em conta a folga de movimento.',
+					ru: 'Значит, ориентировочно потребуется 88 столбиков. Если узор имеет раппорт, количество петель нужно согласовать с его повторением, добавив при необходимости петли симметрии и кромки. Для одежды также учитывают свободу облегания.',
+					uk: 'Отже, орієнтовно знадобиться 88 стовпчиків. Якщо візерунок має рапорт, кількість петель потрібно узгодити з його повторенням, додавши за потреби петлі симетрії та крайові петлі. Для одягу також враховують свободу облягання.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'If your gauge does not match the pattern',
+					pt: 'Se a densidade não corresponder à indicada no esquema',
+					ru: 'Если плотность не совпала с описанием',
+					uk: 'Якщо щільність не збігається з описом'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'If the pattern requires 20 stitches per 10 cm but you have 24, your stitches are smaller: try a slightly larger hook. If you have 17, your stitches are larger: try a smaller hook. Make a new swatch after changing hooks and check not only width but also row height, softness and appearance.',
+					pt: 'Se o esquema pedir 20 pontos em 10 cm e obtiver 24, os seus pontos são menores: experimente uma agulha ligeiramente maior. Se obtiver 17, os pontos são maiores: experimente uma agulha menor. Faça uma nova amostra após mudar de agulha e verifique não só a largura, mas também a altura das carreiras, a suavidade e o aspeto do motivo.',
+					ru: 'Если по схеме требуется 20 столбиков на 10 см, а у вас получилось 24, петли мельче - попробуйте крючок немного больше. Если получилось 17, петли крупнее - попробуйте крючок меньше. После смены крючка свяжите новый образец и проверьте не только ширину, но и высоту рядов, мягкость и внешний вид узора.',
+					uk: "Якщо за схемою потрібно 20 стовпчиків на 10 см, а у вас вийшло 24, петлі менші - спробуйте трохи більший гачок. Якщо вийшло 17, петлі більші - спробуйте менший гачок. Після зміни гачка зв'яжіть новий зразок і перевірте не лише ширину, а й висоту рядів, м'якість і вигляд візерунка."
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Why yarn matters',
+					pt: 'Porque é importante ter em conta o fio',
+					ru: 'Почему важно учитывать пряжу',
+					uk: 'Чому важливо враховувати пряжу'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Different yarns behave differently in fabric. Smooth mercerised cotton, for example, highlights lace patterns beautifully. However, a large cotton garment may stretch under its own weight, so consider this at the swatch stage for tops and skirts.',
+					pt: 'Os fios comportam-se de formas diferentes. Por exemplo, o algodão mercerizado, com a sua superfície lisa, realça os motivos rendados. No entanto, uma peça grande de algodão pode alongar-se com o próprio peso, pelo que convém considerar este aspeto na amostra de blusas e saias.',
+					ru: 'Разные нити по-разному ведут себя в полотне. Например, гладкий мерсеризованный хлопок красиво подчёркивает ажурные узоры. Но большое хлопковое изделие может вытягиваться под собственным весом, поэтому для кофточек и юбок полезно учитывать это ещё на этапе образца.',
+					uk: 'Різні нитки по-різному поводяться в полотні. Наприклад, гладка мерсеризована бавовна гарно підкреслює ажурні візерунки. Але великий бавовняний виріб може витягуватися під власною вагою, тому для кофтинок і спідниць корисно врахувати це ще на етапі зразка.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'I discuss this material in more detail in another article:',
+					pt: 'Falo deste material com mais pormenor noutro artigo:',
+					ru: 'Об этом материале я подробнее рассказываю в другой статье:',
+					uk: 'Про цей матеріал я докладніше розповідаю в іншій статті:'
+				}
+			},
+			{
+				type: 'link',
+				path: '/journal/mercerized-cotton-crochet/',
+				text: {
+					en: 'Mercerised cotton: why I love crocheting with it →',
+					pt: 'Algodão mercerizado: porque gosto de fazer crochet com este fio →',
+					ru: 'Мерсеризованный хлопок: почему я люблю вязать из него крючком →',
+					uk: "Мерсеризована бавовна: чому я люблю в'язати з неї гачком →"
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Breaks matter too',
+					pt: 'As pausas também são importantes',
+					ru: 'Перерывы тоже важны',
+					uk: 'Перерви також важливі'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'When I am excited about a new top or bucket hat, I want to see the result quickly and sometimes spend more time crocheting. Still, it is better to take breaks so that hands, shoulders and eyes can rest. Fatigue can also change your usual yarn tension.',
+					pt: 'Quando me entusiasmo com uma nova blusa ou um chapéu de verão, quero ver rapidamente o resultado e, por vezes, dedico mais tempo ao crochet. Ainda assim, é melhor fazer pausas para descansar as mãos, os ombros e os olhos. O cansaço também pode alterar a tensão habitual do fio.',
+					ru: 'Когда я увлекаюсь новой кофточкой или панамкой, хочется поскорее увидеть результат - и я иногда уделяю вязанию больше времени. Но всё же лучше делать перерывы, чтобы отдыхали руки, плечи и глаза. При усталости привычное натяжение нити тоже может меняться.',
+					uk: "Коли я захоплююся новою кофтинкою чи панамкою, хочеться швидше побачити результат - і я іноді приділяю в'язанню більше часу. Але все ж краще робити перерви, щоб відпочивали руки, плечі й очі. Через втому звичний натяг нитки також може змінюватися."
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'My advice for beginners',
+					pt: 'Os meus conselhos para principiantes',
+					ru: 'Мои советы начинающим',
+					uk: 'Мої поради початківцям'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Do not rush; learn to make even stitches. Check your swatch, especially when dimensions matter. Observe how the chosen yarn behaves in the pattern. Do not be afraid to unravel an unsuccessful section and start again. And always make time to rest.',
+					pt: 'Não tenha pressa; aprenda a fazer pontos uniformes. Verifique a amostra, sobretudo quando as dimensões são importantes. Observe como o fio escolhido se comporta no motivo. Não tenha medo de desmanchar uma parte que não ficou bem e começar de novo. Reserve sempre tempo para descansar.',
+					ru: 'Не торопитесь, учитесь делать ровные петли. Проверяйте образец, особенно если важны размеры. Смотрите, как выбранная нить ведёт себя в узоре. Не бойтесь распустить неудачный участок и начать заново. И обязательно оставляйте время для отдыха.',
+					uk: "Не поспішайте, вчіться робити рівні петлі. Перевіряйте зразок, особливо якщо важливі розміри. Спостерігайте, як обрана нитка поводиться у візерунку. Не бійтеся розпустити невдалу ділянку й почати заново. І обов'язково залишайте час для відпочинку."
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'Beauty begins with small details',
+					pt: 'A beleza começa nos pequenos pormenores',
+					ru: 'Красота начинается с маленьких деталей',
+					uk: 'Краса починається з маленьких деталей'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The choice of yarn, hook, pattern and accurate calculations gradually come together in a finished piece. Even if several rows need reworking, the effort is not wasted: every experience helps us understand the material and improve our skills.',
+					pt: 'A escolha do fio, da agulha, do motivo e os cálculos corretos vão dando forma à peça acabada. Mesmo quando é necessário refazer algumas carreiras, o esforço não é em vão: cada experiência ajuda a compreender melhor o material e a aperfeiçoar a técnica.',
+					ru: 'Выбор нити, крючка, узора и правильные расчёты постепенно складываются в готовую вещь. Даже если приходится переделать несколько рядов, это не напрасная работа: каждый такой опыт помогает лучше понять материал и совершенствовать мастерство.',
+					uk: 'Вибір нитки, гачка, візерунка та правильні розрахунки поступово складаються в готову річ. Навіть якщо доводиться переробити кілька рядів, це не марна робота: кожен такий досвід допомагає краще зрозуміти матеріал і вдосконалювати майстерність.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'I wish you beautiful patterns, even stitches and joy in every new project! Warm wishes, Larisa, Larise creative studio',
+					pt: 'Desejo-lhe belos motivos, pontos uniformes e muita alegria em cada novo projeto! Com carinho, Larisa, Atelier criativo Larise',
+					ru: 'Желаю вам красивых узоров, ровных петелек и радости от каждой новой работы! С теплом, Лариса, творческая мастерская Larise',
+					uk: 'Бажаю вам красивих візерунків, рівних петель і радості від кожної нової роботи! З теплом, Лариса, Творча майстерня Larise'
+				}
+			}
+		]
+	},
+	{
+		slug: 'lace-phone-pouch',
+		tagKey: 'journal_tagWorkshop',
+		date: '2026-10-22',
+		readMinutes: 5,
+		title: {
+			en: 'From a lace idea to a phone pouch. Oh-la-la! ❤️',
+			pt: 'De uma ideia rendada a uma bolsa para telemóvel. Oh-la-la! ❤️',
+			ru: 'От кружевной идеи до сумочки для телефона. И Оля-ля! ❤️',
+			uk: 'Від ажурної ідеї до сумочки для телефону. І Оля-ля! ❤️'
+		},
+		excerpt: {
+			en: 'How a heart-shaped lace pattern turned into a phone pouch - with a felt lining, a twisted cord strap and tiny rose buttons.',
+			pt: 'Como um padrão rendado em forma de coração se tornou numa bolsa para telemóvel - com forro em feltro, alça de cordão trançado e botões em forma de rosa.',
+			ru: 'Как кружевная схема в форме сердечка превратилась в ажурную сумочку для телефона - с фетровой подкладкой, витым шнуром и пуговицами-розочками.',
+			uk: 'Як ажурна схема у формі сердечка перетворилася на сумочку для телефону - з фетровою підкладкою, витим шнуром і ґудзиками-трояндочками.'
+		},
+		body: [
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/01-finished-bag.webp',
+				width: 1024,
+				height: 1536,
+				alt: {
+					en: 'The finished lace phone pouch with a long twisted-cord strap',
+					pt: 'A bolsa rendada para telemóvel terminada, com alça longa de cordão trançado',
+					ru: 'Готовая ажурная сумочка для телефона с длинной витой ручкой',
+					uk: 'Готова ажурна сумочка для телефону з довгою витою ручкою'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Sometimes a new piece begins completely unexpectedly. You see a beautiful pattern, admire it, and think: "Why not give it a try?"',
+					pt: 'Por vezes, uma peça nova começa de forma completamente inesperada. Vemos um padrão bonito, ficamos a admirá-lo e pensamos: "E porque não tentar?"',
+					ru: 'Иногда новая работа начинается совершенно неожиданно. Увидишь красивый узор, залюбуешься и подумаешь: «А почему бы не попробовать?»',
+					uk: 'Іноді нова робота починається зовсім несподівано. Побачиш красивий візерунок, замилуєшся і подумаєш: «А чому б не спробувати?»'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "That's exactly how the story of my new little bag began.",
+					pt: 'Foi assim que começou também a história da minha nova bolsa.',
+					ru: 'Вот так началась и история моей новой сумочки.',
+					uk: 'Так почалася і історія моєї нової сумочки.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'It all started with a lace heart',
+					pt: 'Tudo começou com um coração de crochê',
+					ru: 'Всё началось с кружевного сердечка',
+					uk: 'Все почалося з ажурного сердечка'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'One day I came across a pattern for an unusual crocheted bag. Delicate, lacy, with beautiful scalloped edges, it caught my eye right away. I especially loved its shape - it looked a little like a heart.',
+					pt: 'Um dia encontrei um padrão para uma bolsa de crochê pouco comum. Delicada, rendada, com bordas bonitas em forma de concha, chamou-me logo a atenção. Gostei especialmente da sua forma - parecida com um coração.',
+					ru: 'Однажды мне попалась схема необычной сумочки, связанной крючком. Нежная, ажурная, с красивыми кружевными краями, она сразу привлекла моё внимание. Особенно понравилась её форма - немного напоминающая сердечко.',
+					uk: "Якось мені потрапила схема незвичної сумочки, зв'язаної гачком. Нiжна, ажурна, з гарними мереживними краями, вона відразу привернула мою увагу. Особливо сподобалася її форма - трохи схожа на сердечко."
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/02-pattern-idea.webp',
+				width: 853,
+				height: 1280,
+				alt: {
+					en: 'The crochet chart for the heart pattern, with a stitch-symbol legend, that started the idea',
+					pt: 'O esquema de crochê do coração, com legenda de pontos, que deu origem à ideia',
+					ru: 'Схема вязания сердечка с условными обозначениями, с которой началась идея',
+					uk: "Схема в'язання сердечка з умовними позначеннями, з якої почалася ідея"
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'But looking at the pattern, I started thinking: "What beauty! What if I made a bag like this not just pretty, but useful too?"',
+					pt: 'Mas, ao olhar para o padrão, pensei: "Que lindo! E se fizesse uma bolsa assim não só bonita, mas também útil?"',
+					ru: 'Но, рассматривая схему, я задумалась: «Какая красота! А что, если сделать такую сумочку не только нарядной, но и полезной?»',
+					uk: 'Але, розглядаючи схему, я задумалася: «Яка краса! А що, якщо зробити таку сумочку не тільки гарною, а й корисною?»'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'For example, one you could carry a phone in. Sometimes you just want to go for a walk without a big bag, but you still need your phone close at hand.',
+					pt: 'Por exemplo, uma em que se pudesse levar o telemóvel. Às vezes apetece sair para um passeio sem uma bolsa grande, mas o telemóvel continua a ser preciso à mão.',
+					ru: 'Например, чтобы в ней можно было носить телефон. Ведь иногда так хочется выйти на прогулку налегке, не брать с собой большую сумку, а телефон всё-таки должен быть под рукой.',
+					uk: 'Наприклад, щоб у ній можна було носити телефон. Бо іноді так хочеться вийти на прогулянку без великої сумки, а телефон все одно має бути під рукою.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "And that's when my little creative experiments began!",
+					pt: 'E foi aí que começaram as minhas pequenas experiências criativas!',
+					ru: 'И тут начались мои маленькие творческие эксперименты!',
+					uk: 'І тут почалися мої маленькі творчі експерименти!'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'When the pattern starts to change',
+					pt: 'Quando o padrão começa a mudar',
+					ru: 'Когда узор начинает меняться',
+					uk: 'Коли візерунок починає змінюватися'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The original design was very pretty, but quite airy and delicate. For a phone, a bag like that seemed too fragile to me.',
+					pt: 'O desenho original era muito bonito, mas bastante leve e delicado. Para um telemóvel, essa bolsa pareceu-me demasiado frágil.',
+					ru: 'Первоначальный рисунок был очень красивым, но довольно воздушным и нежным. Для телефона такая сумочка показалась мне слишком хрупкой.',
+					uk: 'Первісний малюнок був дуже гарним, але досить повітряним і нiжним. Для телефону така сумочка здалася мені занадто крихкою.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'So I decided to adjust the pattern a little: I added similar crochet elements and widened the lace to get the bag to the size I needed.',
+					pt: 'Por isso decidi alterar um pouco o padrão: adicionei elementos de crochê semelhantes e alarguei o rendado para que a bolsa ficasse com o tamanho certo.',
+					ru: 'Поэтому я решила немного изменить схему: добавила похожие элементы вязания и расширила ажурный узор, чтобы сумочка получилась нужного размера.',
+					uk: "Тому я вирішила трохи змінити схему: додала схожі елементи в'язання і розширила ажурний візерунок, щоб сумочка вийшла потрібного розміру."
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/03-start-of-crochet.webp',
+				width: 1312,
+				height: 1199,
+				alt: {
+					en: 'The first rows of the future bag, yarn and hook',
+					pt: 'As primeiras carreiras da futura bolsa, fio e agulha',
+					ru: 'Первые ряды будущей сумочки, нитки и крючок',
+					uk: 'Перші ряди майбутньої сумочки, нитки та гачок'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Stitch by stitch, row by row - and the lace fabric gradually took on a new shape. I wanted to keep the lightness and beauty of the original design, but make the bag more practical for everyday use.',
+					pt: 'Ponto a ponto, carreira a carreira - e o tecido rendado foi ganhando pouco a pouco uma nova forma. Queria manter a leveza e a beleza do desenho original, mas tornar a bolsa mais prática para o dia a dia.',
+					ru: 'Петелька за петелькой, ряд за рядом - и кружевное полотно постепенно приобретало новую форму. Мне хотелось сохранить лёгкость и красоту первоначального рисунка, но сделать сумочку более удобной для повседневного использования.',
+					uk: 'Петелька за петелькою, ряд за рядом - і ажурне полотно поступово набувало нової форми. Мені хотілося зберегти легкість і красу первісного малюнка, але зробити сумочку зручнішою для повсякденного використання.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/04-lace-pattern.webp',
+				width: 1145,
+				height: 1374,
+				alt: {
+					en: 'A lace detail of the future bag against a light background',
+					pt: 'Um detalhe rendado da futura bolsa sobre um fundo claro',
+					ru: 'Ажурная деталь будущей сумочки на светлом фоне',
+					uk: 'Ажурна деталь майбутньої сумочки на світлому тлі'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'And I think it worked!',
+					pt: 'E acho que resultou!',
+					ru: 'И, кажется, у меня получилось!',
+					uk: 'І, здається, у мене вийшло!'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'A little secret inside',
+					pt: 'Um pequeno segredo por dentro',
+					ru: 'Маленький секрет внутри',
+					uk: 'Маленький секрет усередині'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Once the main part was ready, the next question came up: how do I protect the phone without hiding the pretty lace pattern?',
+					pt: 'Quando a parte principal ficou pronta, surgiu a próxima questão: como proteger o telemóvel sem esconder o bonito padrão rendado?',
+					ru: 'Когда основная часть была готова, возник следующий вопрос: как защитить телефон и при этом не закрыть красивый ажурный узор?',
+					uk: 'Коли основна частина була готова, виникло наступне питання: як захистити телефон і при цьому не закрити гарний ажурний візерунок?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The solution turned out to be quite simple - felt! I made a light-coloured felt lining that gave the bag its shape and sturdiness.',
+					pt: 'A solução acabou por ser bastante simples - feltro! Fiz um forro de feltro claro que deu à bolsa a sua forma e firmeza.',
+					ru: 'Решение нашлось довольно простое - фетр! Я сделала светлую фетровую подкладку, которая придала сумочке форму и плотность.',
+					uk: 'Рішення знайшлося досить просте - фетр! Я зробила світлу фетрову підкладку, яка надала сумочці форми і щільності.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/06-lining-inside.webp',
+				width: 1086,
+				height: 1448,
+				alt: {
+					en: 'Inside the bag: the light felt lining and where the cord attaches',
+					pt: 'Por dentro da bolsa: o forro de feltro claro e a fixação do cordão',
+					ru: 'Внутри сумочки: светлая фетровая подкладка и крепление шнура',
+					uk: 'Усередині сумочки: світла фетрова підкладка і кріплення шнура'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "And a little miracle happened: against the light background, the lace pattern looked even more striking! Now the phone doesn't touch the lace crochet directly, and the bag itself holds its shape much better.",
+					pt: 'E aconteceu um pequeno milagre: sobre o fundo claro, o padrão rendado ficou ainda mais expressivo! Agora o telemóvel já não toca diretamente no crochê rendado, e a própria bolsa mantém melhor a forma.',
+					ru: 'И произошло маленькое чудо: на светлом фоне кружевной рисунок стал выглядеть ещё выразительнее! Теперь телефон не соприкасается непосредственно с ажурным вязанием, а сама сумочка лучше держит форму.',
+					uk: "І сталося маленьке диво: на світлому тлі ажурний малюнок став виглядати ще виразніше! Тепер телефон не торкається безпосередньо ажурного в'язання, а сама сумочка краще тримає форму."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Pretty? Yes! Practical? Also yes!',
+					pt: 'Bonito? Sim! Prático? Também sim!',
+					ru: 'Красиво? Да! Практично? Тоже да!',
+					uk: 'Красиво? Так! Практично? Теж так!'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'And what about the strap?',
+					pt: 'E a alça?',
+					ru: 'А как же ручка?',
+					uk: 'А як же ручка?'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The strap needed a bit of imagination too. I chose a beautiful twisted cord in a soft shade that matched the yarn colour.',
+					pt: 'A alça também precisou de alguma imaginação. Escolhi um bonito cordão trançado num tom suave, a condizer com a cor do fio.',
+					ru: 'С ручкой тоже пришлось немного пофантазировать. Я выбрала красивый витой шнур нежного оттенка, подходящего к цвету ниток.',
+					uk: 'З ручкою теж довелося трохи поекспериментувати. Я обрала гарний витий шнур нiжного відтінку, що підходив до кольору ниток.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/05-materials.webp',
+				width: 1312,
+				height: 1199,
+				alt: {
+					en: 'The yarn and twisted cord used for the bag',
+					pt: 'O fio e o cordão trançado usados na bolsa',
+					ru: 'Нитки и витой шнур, использованные для сумочки',
+					uk: 'Нитки і витий шнур, використані для сумочки'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'To make the attachment neat, I placed the cord between the layers of the felt lining. Decorative metal connectors helped finish it off nicely and keep the twists together.',
+					pt: 'Para que a fixação ficasse arrumada, coloquei o cordão entre as camadas do forro de feltro. Conectores metálicos decorativos ajudaram a acabá-lo bem e a manter as voltas juntas.',
+					ru: 'Чтобы крепление получилось аккуратным, расположила шнур между деталями фетровой подкладки. А декоративные металлические соединители помогли красиво оформить его и удержать витки вместе.',
+					uk: "Щоб кріплення вийшло акуратним, я розташувала шнур між деталями фетрової підкладки. А декоративні металеві з'єднувачі допомогли красиво оформити його і утримати витки разом."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The result was a comfortable, long strap that lets the bag be worn over the shoulder.',
+					pt: 'O resultado foi uma alça longa e confortável, que permite usar a bolsa a tiracolo.',
+					ru: 'Получилась удобная длинная ручка, благодаря которой сумочку можно носить на плече.',
+					uk: 'Вийшла зручна довга ручка, завдяки якій сумочку можна носити на плечі.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'The finishing touches - tiny roses',
+					pt: 'Os últimos toques - pequenas rosas',
+					ru: 'Последние штрихи - маленькие розочки',
+					uk: 'Останні штрихи - маленькі трояндочки'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'And what would a lace bag be without a little decoration? For the clasp, I chose pretty sew-on metal buttons shaped like tiny roses. They suited the delicate pattern perfectly.',
+					pt: 'E que bolsa rendada seria sem um pouco de decoração? Para o fecho, escolhi bonitos botões metálicos de costura em forma de pequenas rosas. Combinaram perfeitamente com o padrão delicado.',
+					ru: 'Ну и какая же кружевная сумочка без украшений? Для застёжки я выбрала красивые пришивные металлические пуговицы в форме маленьких розочек. Они прекрасно подошли к нежному узору.',
+					uk: 'Ну і яка ж ажурна сумочка без прикрас? Для застібки я обрала гарні металеві ґудзики у формі маленьких трояндочок. Вони чудово підійшли до нiжного візерунка.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/07-flap-and-clasp.webp',
+				width: 1086,
+				height: 1448,
+				alt: {
+					en: 'The flap of the bag and the rose-shaped buttons, against a light background',
+					pt: 'A pala da bolsa e os botões em forma de rosa, sobre um fundo claro',
+					ru: 'Клапан сумочки и пришивные пуговицы-розочки на светлом фоне',
+					uk: 'Клапан сумочки та ґудзики-трояндочки на світлому тлі'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'One more little rose decorated the bottom of the bag, like a final touch to this lace story.',
+					pt: 'Mais uma pequena rosa decorou a parte inferior da bolsa, como um ponto final nesta história de crochê.',
+					ru: 'Ещё одна розочка украсила нижнюю часть сумочки, словно поставив последнюю точку в этой кружевной истории.',
+					uk: 'Ще одна трояндочка прикрасила нижню частину сумочки, наче поставивши останню крапку в цій ажурній історії.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/08-back-side.webp',
+				width: 1086,
+				height: 1448,
+				alt: {
+					en: 'The back of the bag, with the flap neatly sewn on',
+					pt: 'A parte de trás da bolsa, com a pala cosida com cuidado',
+					ru: 'Обратная сторона сумочки с аккуратно пришитым клапаном',
+					uk: 'Зворотна сторона сумочки з акуратно пришитим клапаном'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'And here I am, looking at the finished piece...',
+					pt: 'E aqui estou eu, a olhar para a peça terminada...',
+					ru: 'И вот я смотрю на готовую работу...',
+					uk: 'І от я дивлюся на готову роботу...'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**Oh-la-la! The phone pouch is ready!** ❤️',
+					pt: '**Oh-la-la! A bolsa para telemóvel está pronta!** ❤️',
+					ru: '**Оля-ля! Сумочка для телефона готова!** ❤️',
+					uk: '**І Оля-ля! Сумочка для телефону готова!** ❤️'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: 'A small bag with a lot of character',
+					pt: 'Uma bolsa pequena com muito carácter',
+					ru: 'Маленькая сумочка с большим характером',
+					uk: 'Маленька сумочка з великим характером'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'The result is a light, delicate, unusual little bag that combines lace beauty with practicality.',
+					pt: 'O resultado é uma bolsa leve, delicada e pouco comum, que junta a beleza do crochê com a praticidade.',
+					ru: 'Получилась лёгкая, нежная, необычная сумочка, в которой соединились кружевная красота и практичность.',
+					uk: 'Вийшла легка, нiжна, незвичайна сумочка, в якій поєдналися ажурна краса і практичність.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**Bag size - 21 × 21 cm. Strap length - 72 cm (along the full length of the cord).**',
+					pt: '**Tamanho da bolsa - 21 × 21 cm. Comprimento da alça - 72 cm (ao longo de todo o cordão).**',
+					ru: '**Размеры сумочки - 21 × 21 см. Длина ручки - 72 см (по всей длине шнура).**',
+					uk: '**Розміри сумочки - 21 × 21 см. Довжина ручки - 72 см (по всій довжині шнура).**'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "It's perfect for a walk, a summer getaway, meeting friends, or simply to add a little romance to an everyday look. And of course, a piece like this could make an unusual gift for someone close to you.",
+					pt: 'É perfeita para um passeio, uma escapadela de verão, um encontro com amigas, ou simplesmente para dar um toque de romantismo a um look do dia a dia. E claro, uma peça assim pode ser um presente original para alguém especial.',
+					ru: 'Она подойдёт для прогулки, летнего отдыха, встречи с подругами или просто для того, чтобы добавить немного романтики в повседневный образ. И, конечно, такая вещица может стать необычным подарком для близкого человека.',
+					uk: 'Вона підійде для прогулянки, літнього відпочинку, зустрічі з подругами або просто щоб додати трохи романтики у повсякденний образ. І звісно, така річ може стати незвичайним подарунком для близької людини.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/journal/lace-phone-pouch/09-finished-bag-original.webp',
+				width: 1024,
+				height: 1536,
+				alt: {
+					en: 'The phone pouch out for a walk by the sea',
+					pt: 'A bolsa para telemóvel num passeio à beira-mar',
+					ru: 'Сумочка для телефона на прогулке у моря',
+					uk: 'Сумочка для телефону на прогулянці біля моря'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "But for me, the most interesting part of this story isn't even the finished bag - it's how one small idea gradually turned into another.",
+					pt: 'Mas, para mim, a parte mais interessante desta história não é a bolsa terminada - é a forma como uma pequena ideia se foi transformando noutra, pouco a pouco.',
+					ru: 'Но для меня самое интересное в этой истории даже не готовая сумочка, а то, как одна маленькая идея постепенно превращалась в другую.',
+					uk: 'Але для мене найцікавіше в цій історії навіть не готова сумочка, а те, як одна маленька ідея поступово перетворювалася на іншу.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "Because handmade craft isn't just about following a pattern. It's also the chance to invent, to change things, to try, sometimes to unravel and start again. And to feel enormous joy when what you imagined finally comes together!",
+					pt: 'Porque o trabalho manual não é só saber seguir um padrão. É também a oportunidade de inventar, alterar, experimentar, por vezes desfazer e começar de novo. E sentir uma enorme satisfação quando o que imaginámos finalmente resulta!',
+					ru: 'Ведь рукоделие - это не только умение вязать по схеме. Это ещё и возможность придумывать, изменять, пробовать, иногда распускать и начинать заново. И получать огромное удовольствие, когда задуманное наконец получается!',
+					uk: "Адже рукоділля - це не тільки вміння в'язати за схемою. Це ще й можливість вигадувати, змінювати, пробувати, іноді розпускати і починати знову. І отримувати величезне задоволення, коли задумане нарешті вдається!"
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: '**These are exactly the little creative adventures I love about my workshop, Larise.** 🌷',
+					pt: '**São exatamente estas pequenas aventuras criativas que adoro na minha oficina, Larise.** 🌷',
+					ru: '**Вот за такие маленькие творческие приключения я и люблю свою мастерскую Larise.** 🌷',
+					uk: '**Саме за такі маленькі творчі пригоди я і люблю свою майстерню Larise.** 🌷'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'You can see photos, details and availability of this bag in the catalogue.',
+					pt: 'Pode ver fotografias, características e disponibilidade desta bolsa no catálogo.',
+					ru: 'Посмотреть фотографии, характеристики и наличие этой сумочки можно в галерее.',
+					uk: 'Переглянути фотографії, характеристики та наявність цієї сумочки можна в каталозі.'
+				}
+			},
+			{
+				type: 'link',
+				path: '/products/lace-phone-pouch/',
+				text: {
+					en: 'View the bag →',
+					pt: 'Ver a bolsa →',
+					ru: 'Посмотреть сумочку →',
+					uk: 'Переглянути сумочку →'
+				}
+			}
+		]
+	},
+	{
 		slug: 'mercerized-cotton-crochet',
 		tagKey: 'journal_tagMaterials',
 		date: '2026-11-17',
@@ -41,7 +918,7 @@ export const journalPosts = [
 			en: 'Mercerised cotton: why I love crocheting with it',
 			pt: 'Algodão mercerizado: porque gosto de crochear com ele',
 			ru: 'Мерсеризованный хлопок: почему я люблю вязать из него крючком',
-			uk: 'Мерсеризована бавовна: чому я люблю в’язати з неї гачком'
+			uk: "Мерсеризована бавовна: чому я люблю в'язати з неї гачком"
 		},
 		excerpt: {
 			en: 'The properties of the yarn, choosing a hook and a handmade summer set - the personal experience of Larise.',
@@ -65,7 +942,7 @@ export const journalPosts = [
 					en: 'A special place in my work belongs to mercerised cotton. I love its smooth surface, its delicate sheen, and how expressively it looks in openwork crochet.',
 					pt: 'Um lugar especial no meu trabalho pertence ao algodão mercerizado. Amo a sua superfície lisa, o brilho delicado e a forma expressiva como se destaca no croché rendado.',
 					ru: 'Особое место в моём творчестве занимает мерсеризованный хлопок. Я люблю его гладкую поверхность, деликатный блеск и то, как выразительно он смотрится в ажурном вязании крючком.',
-					uk: 'Особливе місце в мо’й творчості посідає мерсеризована бавовна. Я люблю її гладку поверхню, делікатний блиск і те, як виразно вона виглядає в ажурному в’язанні гачком.'
+					uk: "Особливе місце в моїй творчості посідає мерсеризована бавовна. Я люблю її гладку поверхню, делікатний блиск і те, як виразно вона виглядає в ажурному в'язанні гачком."
 				}
 			},
 			{
@@ -92,7 +969,7 @@ export const journalPosts = [
 					en: 'This treatment can strengthen the fibre, improve how it takes dyes, and give the yarn its characteristic soft sheen. At the same time, the material remains cotton.',
 					pt: 'Este tratamento pode reforçar a fibra, melhorar a fixação dos corantes e dar ao fio o seu brilho suave característico. Ao mesmo tempo, o material continua a ser algodão.',
 					ru: 'Такая обработка может повысить прочность волокна, улучшить восприятие красителей и придать нити характерный мягкий блеск. При этом материал остаётся хлопком.',
-					uk: 'Така обробка може підвищити міцність волокна, поліпшити сприйняття барвників і надати нитці характерний м’який блиск. При цьому матеріал залишається бавовною.'
+					uk: "Така обробка може підвищити міцність волокна, поліпшити сприйняття барвників і надати нитці характерний м'який блиск. При цьому матеріал залишається бавовною."
 				}
 			},
 			{
@@ -128,7 +1005,7 @@ export const journalPosts = [
 					en: 'An ordinary cotton thread often looks matte, while a mercerised one is smoother and slightly silky. It beautifully highlights the small details of crochet: arches, petals, round motifs and lace edging.',
 					pt: 'Um fio de algodão comum muitas vezes parece fosco, enquanto o mercerizado é mais liso e levemente sedoso. Realça com beleza os pequenos detalhes do croché: arcos, pétalas, motivos redondos e bordas rendadas.',
 					ru: 'Обычная хлопковая нить часто выглядит матовой, а мерсеризованная - более гладкой и слегка шелковистой. Она особенно красиво подчёркивает мелкие детали вязания: арочки, лепестки, круглые мотивы и кружевную кайму.',
-					uk: 'Звичайна бавовняна нитка часто виглядає матовою, а мерсеризована - більш гладкою і трохи шовковистою. Вона особливо гарно підкреслює дрібні деталі в’язання: арочки, пелюстки, круглі мотиви і мереживну облямівку.'
+					uk: "Звичайна бавовняна нитка часто виглядає матовою, а мерсеризована - більш гладкою і трохи шовковистою. Вона особливо гарно підкреслює дрібні деталі в'язання: арочки, пелюстки, круглі мотиви і мереживну облямівку."
 				}
 			},
 			{
@@ -137,7 +1014,7 @@ export const journalPosts = [
 					en: 'But the properties of the finished piece depend not only on mercerisation: the thickness of the yarn, its twist, the chosen pattern and the knitting tension all matter.',
 					pt: 'Mas as propriedades da peça acabada dependem não só da mercerização: importam a espessura do fio, a sua torção, o padrão escolhido e a tensão do trabalho.',
 					ru: 'Но свойства готовой вещи зависят не только от мерсеризации: важны толщина пряжи, её крутка, выбранный узор и плотность вязания.',
-					uk: 'Але властивості готової речі залежать не тільки від мерсеризації: важливі товщина пряжі, її скрутка, обраний візерунок і щільність в’язання.'
+					uk: "Але властивості готової речі залежать не тільки від мерсеризації: важливі товщина пряжі, її скрутка, обраний візерунок і щільність в'язання."
 				}
 			},
 			{
@@ -146,7 +1023,7 @@ export const journalPosts = [
 					en: 'What can you crochet with it?',
 					pt: 'O que se pode crochear com ele?',
 					ru: 'Какие изделия можно связать крючком?',
-					uk: 'Які вироби можна зв’язати гачком?'
+					uk: "Які вироби можна зв'язати гачком?"
 				}
 			},
 			{
@@ -155,7 +1032,7 @@ export const journalPosts = [
 					en: 'Mercerised cotton makes lovely openwork tops and blouses, skirts, light dresses, little bags, collars, doilies and other decorative pieces. For clothing I try to choose a soft, pliable fabric, while for a small bag I sometimes pick a denser crochet so it holds its shape better.',
 					pt: 'Com algodão mercerizado fazem-se tops e blusas rendados, saias, vestidos leves, bolsinhas, colarinhos, naperons e outras peças decorativas. Para roupa procuro escolher um tecido macio e maleável, enquanto para uma bolsa pequena às vezes opto por um croché mais denso, para que conserve melhor a forma.',
 					ru: 'Из мерсеризованного хлопка получаются ажурные кофточки и топы, юбки, лёгкие платья, сумочки, воротнички, салфетки и другие декоративные вещи. Для одежды я стараюсь подобрать мягкое, пластичное полотно, а для сумочки иногда выбираю более плотное вязание, чтобы она лучше держала форму.',
-					uk: 'З мерсеризованої бавовни виходять ажурні кофточки і топи, спідниці, легкі сукні, сумочки, коміри, серветки та інші декоративні речі. Для одягу я намагаюся підібрати м’яке, пластичне полотно, а для сумочки іноді обираю щільніше в’язання, щоб вона краще тримала форму.'
+					uk: "З мерсеризованої бавовни виходять ажурні кофточки і топи, спідниці, легкі сукні, сумочки, коміри, серветки та інші декоративні речі. Для одягу я намагаюся підібрати м'яке, пластичне полотно, а для сумочки іноді обираю щільніше в'язання, щоб вона краще тримала форму."
 				}
 			},
 			{
@@ -182,7 +1059,7 @@ export const journalPosts = [
 					en: 'The blouse is crocheted from round openwork motifs, and the skirt is decorated with a lace pattern with a wavy edge. A small crocheted bag completed the summer look. I love that the pieces go together, even though each has its own pattern.',
 					pt: 'A blusa é feita de motivos rendados redondos, e a saia é decorada com um padrão de renda com barra ondulada. Uma pequena bolsa em croché completou o look de verão. Gosto do facto de as peças combinarem entre si, embora cada uma tenha o seu próprio desenho.',
 					ru: 'Кофточка связана из круглых ажурных мотивов, а юбку украшает кружевной узор с волнистым краем. Небольшая вязаная сумочка из мерсеризованного хлопка дополнила летний образ. Мне нравится, что вещи сочетаются между собой, хотя у каждой - собственный рисунок.',
-					uk: 'Кофточка зв’язана з круглих ажурних мотивів, а спідницю прикрашає мереживний візерунок із хвильлястим краєм. Невелика в’язана сумочка з мерсеризованої бавовни доповнила літній образ. Мені подобається, що речі поєднуються між собою, хоча в кожної - власний малюнок.'
+					uk: "Кофточка зв'язана з круглих ажурних мотивів, а спідницю прикрашає мереживний візерунок із хвильлястим краєм. Невелика в'язана сумочка з мерсеризованої бавовни доповнила літній образ. Мені подобається, що речі поєднуються між собою, хоча в кожної - власний малюнок."
 				}
 			},
 			{
@@ -210,7 +1087,7 @@ export const journalPosts = [
 					en: 'My handmade summer set: an openwork blouse, skirt and bag crocheted from mercerised cotton. Photo from the Larise archive.',
 					pt: 'O meu conjunto de verão feito à mão: blusa rendada, saia e bolsa em croché de algodão mercerizado. Fotografia do arquivo Larise.',
 					ru: 'Мой летний комплект ручной работы: ажурная кофточка, юбка и сумочка, связанные крючком из мерсеризованного хлопка. Фото из архива Larise.',
-					uk: 'Мій літній комплект ручної роботи: ажурна кофточка, спідниця і сумочка, зв’язані гачком з мерсеризованої бавовни. Фото з архіву Larise.'
+					uk: "Мій літній комплект ручної роботи: ажурна кофточка, спідниця і сумочка, зв'язані гачком з мерсеризованої бавовни. Фото з архіву Larise."
 				}
 			},
 			{
@@ -238,7 +1115,7 @@ export const journalPosts = [
 					en: 'The hook size affects the character of the fabric. One that is too small can make the crochet tight and stiff, and one that is too large - loose. So before a big project I advise crocheting a sample with your chosen pattern, washing and drying it the way you plan to care for the finished piece, and then checking the measurements.',
 					pt: 'O tamanho do crochê afecta o carácter do tecido. Um demasiado pequeno pode tornar o trabalho apertado e rígido, e um demasiado grande - frouxo. Por isso, antes de um trabalho grande aconselho a fazer uma amostra com o padrão escolhido, lavá-la e secá-la da forma como planeia cuidar da peça acabada e depois verificar as medidas.',
 					ru: 'Размер крючка влияет на характер полотна. Слишком маленький может сделать вязание тугим и жёстким, а слишком большой - рыхлым. Поэтому перед большой работой я советую связать образец выбранным узором, постирать и высушить его так, как планируется ухаживать за готовой вещью, а затем проверить размеры.',
-					uk: 'Розмір гачка впливає на характер полотна. Занадто маленький може зробити в’язання тугою і жорсткою, а занадто великий - пухкою. Тому перед великою роботою я раджу зв’язати зразок обраним візерунком, випрати і висушити його так, як плануєте доглядати за готовою річчю, а потім перевірити розміри.'
+					uk: "Розмір гачка впливає на характер полотна. Занадто маленький може зробити в'язання тугою і жорсткою, а занадто великий - пухкою. Тому перед великою роботою я раджу зв'язати зразок обраним візерунком, випрати і висушити його так, як плануєте доглядати за готовою річчю, а потім перевірити розміри."
 				}
 			},
 			{
@@ -247,7 +1124,7 @@ export const journalPosts = [
 					en: 'This is especially important for blouses and skirts: the fit depends on the tension. I will tell you more about this in a separate article about crochet tension.',
 					pt: 'Isto é especialmente importante para blusas e saias: o caimento depende da tensão. Contarei mais sobre isto num artigo separado sobre a tensão do croché.',
 					ru: 'Особенно это важно для кофточек и юбок: от плотности зависит посадка изделия. Подробнее об этом я расскажу в отдельной статье о плотности вязания крючком.',
-					uk: 'Особливо це важливо для кофточок і спідниць: від щільності залежить посадка виробу. Детальніше про це я розповім в окремій статті про щільність в’язання гачком.'
+					uk: "Особливо це важливо для кофточок і спідниць: від щільності залежить посадка виробу. Детальніше про це я розповім в окремій статті про щільність в'язання гачком."
 				}
 			},
 			{
@@ -292,7 +1169,7 @@ export const journalPosts = [
 					en: 'For me, crochet is a way to try new patterns and create pieces with their own character. Mercerised cotton helps the beauty of an openwork pattern unfold, and every finished piece reminds me how much joy an ordinary thread can bring.',
 					pt: 'Para mim, o croché é uma forma de experimentar novos padrões e criar peças com carácter próprio. O algodão mercerizado ajuda a revelar a beleza do desenho rendado, e cada peça acabada recorda-me quanta alegria pode trazer um fio comum.',
 					ru: 'Для меня вязание крючком - возможность пробовать новые узоры и создавать вещи со своим характером. Мерсеризованный хлопок помогает раскрыть красоту ажурного рисунка, а каждая готовая работа напоминает, сколько радости может принести обычная нить.',
-					uk: 'Для мене в’язання гачком - можливість пробувати нові візерунки і створювати речі зі своїм характером. Мерсеризована бавовна допомагає розкрити красу ажурного малюнка, а кожна готова робота нагадує, скільки радості може принести звичайна нитка.'
+					uk: "Для мене в'язання гачком - можливість пробувати нові візерунки і створювати речі зі своїм характером. Мерсеризована бавовна допомагає розкрити красу ажурного малюнка, а кожна готова робота нагадує, скільки радості може принести звичайна нитка."
 				}
 			},
 			{
@@ -944,11 +1821,454 @@ export const journalPosts = [
 		]
 	},
 	{
+		slug: 'caring-for-beadwork',
+		tagKey: 'journal_tagCare',
+		date: '2026-04-28',
+		readMinutes: 6,
+		title: {
+			en: 'How to keep beadwork jewellery beautiful for years',
+			pt: 'Como manter a beleza das joias em contas durante anos',
+			ru: 'Как сохранить красоту изделий из бисера и бусин надолго',
+			uk: 'Як надовго зберегти красу виробів із бісеру та намистин'
+		},
+		excerpt: {
+			en: 'Storage, cleaning, and what not to do so the thread lasts for years.',
+			pt: 'Armazenamento, limpeza e o que evitar para o fio durar anos.',
+			ru: 'Хранение, чистка и что точно не стоит делать, чтобы нить прослужила годы.',
+			uk: 'Зберігання, чищення і чого точно не варто робити, щоб нитка прослужила роки.'
+		},
+		body: [
+			{
+				type: 'p',
+				text: {
+					en: 'I love seed beads and beads for the way they play with light. Sometimes you pick up a finished piece, turn it toward the window - and it shines in a completely different way. ✨',
+					pt: 'Adoro o bisel e as contas pela forma como brincam com a luz. Às vezes pegamos numa peça pronta, viramo-la para a janela - e ela brilha de um jeito completamente diferente. ✨',
+					ru: 'Я очень люблю бисер и бусины за то, как они умеют играть со светом. Иногда возьмёшь готовое изделие в руки, повернёшь его к окну - и оно совсем по-другому засияет. ✨',
+					uk: 'Я дуже люблю бісер і намистини за те, як вони вміють грати зі світлом. Іноді береш готовий виріб у руки, повертаєш його до вікна - і він зовсім по-іншому починає сяяти. ✨'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'And of course, when you make something like this with your own hands, you want it to stay as beautiful, bright and shiny as it was on day one, for as long as possible.',
+					pt: 'E claro, quando fazemos uma peça assim com as nossas próprias mãos, queremos que ela continue tão bonita, vibrante e brilhante quanto no primeiro dia, pelo maior tempo possível.',
+					ru: 'И конечно, когда делаешь такую вещь своими руками, хочется, чтобы она как можно дольше оставалась такой же красивой, яркой и блестящей, как в первый день.',
+					uk: 'І звісно, коли робиш таку річ власними руками, хочеться, щоб вона якомога довше залишалася такою ж гарною, яскравою і блискучою, як у перший день.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "In fact, beadwork and beaded pieces don't need any complicated care. You just need to remember a few small rules. I'd like to share them with you.",
+					pt: 'Na verdade, as peças de bisel e contas não exigem cuidados complicados. Basta lembrar algumas pequenas regras. Quero partilhá-las convosco.',
+					ru: 'На самом деле изделия из бисера и бусин не требуют какого-то сложного ухода. Нужно просто помнить несколько небольших правил. Хочу поделиться ими с вами.',
+					uk: "Насправді вироби з бісеру та намистин не потребують якогось складного догляду. Потрібно просто пам'ятати кілька невеликих правил. Хочу поділитися ними з вами."
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/white-bead-blue-bicone-ring-bracelet/1.webp',
+				linkPath: '/products/white-bead-blue-bicone-ring-bracelet/',
+				width: 941,
+				height: 1672,
+				alt: {
+					en: 'White beaded bracelet with blue bicone accent',
+					pt: 'Pulseira de contas brancas com acento em bicone azul',
+					uk: 'Браслет із білого бісеру та синього біконуса',
+					ru: 'Браслет из белого бисера и синего биконуса'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: "💧 Seed beads and beads don't love water",
+					pt: '💧 O bisel e as contas não gostam muito de água',
+					ru: '💧 Бисер и бусины не очень любят воду',
+					uk: '💧 Бісер і намистини не дуже люблять воду'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "If it's a bracelet, ring or other piece of jewellery, it's best to take it off before a shower, a bath, or a trip to the pool.",
+					pt: 'Se for uma pulseira, anel ou outra joia, o melhor é tirá-la antes do duche, do banho ou de ir à piscina.',
+					ru: 'Если это браслет, кольцо или другое украшение, лучше снимать его перед душем, ванной или походом в бассейн.',
+					uk: 'Якщо це браслет, кільце чи інша прикраса, краще знімати її перед душем, ванною або походом у басейн.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "And I'd especially advise against swimming in jewellery in the sea. Salt, water and sun are a wonderful combination for us, but not the best one for beads. 😊",
+					pt: 'E, principalmente, não aconselho nadar no mar com joias postas. Sal, água e sol são uma combinação ótima para nós, mas não tanto para o bisel. 😊',
+					ru: 'И особенно я бы не советовала купаться в украшениях в море. Соль, вода и солнце - прекрасное сочетание для нас, но не самое лучшее для бисера. 😊',
+					uk: 'І особливо я б не радила купатися в прикрасах у морі. Сіль, вода і сонце - чудове поєднання для нас, але не найкраще для бісеру. 😊'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Even if nothing happens to the beads right away, over time their coating can lose its original shine, and the metal parts can darken.',
+					pt: 'Mesmo que nada aconteça às contas de imediato, com o tempo o revestimento pode perder o brilho original, e as partes metálicas podem escurecer.',
+					ru: 'Даже если с бусинами ничего не случится сразу, со временем их покрытие может потерять первоначальный блеск, а металлические детали - потемнеть.',
+					uk: 'Навіть якщо з намистинами нічого не станеться одразу, з часом їхнє покриття може втратити початковий блиск, а металеві деталі - потемніти.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "If a piece accidentally gets wet, it's not a big deal. Just gently blot it with a soft cloth and let it dry naturally.",
+					pt: 'Se uma peça se molhar por acidente, não há problema. Basta secá-la delicadamente com um pano macio e deixá-la secar naturalmente.',
+					ru: 'Если изделие случайно намокло, ничего страшного. Просто аккуратно промокните его мягкой салфеткой и оставьте высохнуть естественным образом.',
+					uk: "Якщо виріб випадково намок, нічого страшного. Просто акуратно промокніть його м'якою серветкою і дайте висохнути природним шляхом."
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/white-silver-princess-beaded-bracelet/1.webp',
+				linkPath: '/products/white-silver-princess-beaded-bracelet/',
+				width: 1448,
+				height: 1086,
+				alt: {
+					en: 'White and silver beaded bracelet',
+					pt: 'Pulseira em contas brancas e prateadas',
+					uk: 'Браслет з білого та срібного бісеру',
+					ru: 'Браслет из белого и серебристого бисера'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: "☀️ Don't leave it in bright sun for long",
+					pt: '☀️ Não deixe muito tempo ao sol forte',
+					ru: '☀️ Не оставляйте надолго на ярком солнце',
+					uk: '☀️ Не залишайте надовго на яскравому сонці'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Wearing jewellery in summer is, of course, absolutely fine - and encouraged!',
+					pt: 'Usar joias no verão é, claro, perfeitamente possível - e recomendado!',
+					ru: 'Носить украшения летом, конечно же, можно и нужно!',
+					uk: 'Носити прикраси влітку, звісно ж, можна і потрібно!'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "But I wouldn't recommend storing them where direct sunlight falls on them every day. For example, try not to leave a bracelet or a bag on a windowsill or in a car under the sun for long.",
+					pt: 'Mas não aconselho guardá-las onde a luz solar direta incide todos os dias. Por exemplo, evite deixar uma pulseira ou uma bolsa muito tempo no parapeito da janela ou dentro do carro ao sol.',
+					ru: 'Но хранить их там, где на них каждый день падают прямые солнечные лучи, я бы не советовала. Например, не стоит надолго оставлять браслет или сумочку на подоконнике или в машине под солнцем.',
+					uk: 'Але зберігати їх там, куди щодня потрапляють прямі сонячні промені, я б не радила. Наприклад, не варто надовго залишати браслет або сумочку на підвіконні чи в машині на сонці.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Some beads have a beautiful coloured, pearlescent or metallic coating, and constant bright sun can gradually change its shade over time.',
+					pt: 'Algumas contas têm um belo revestimento colorido, perolado ou metalizado, e o sol forte constante pode, com o tempo, alterar o seu tom.',
+					ru: 'Некоторые бусины имеют красивое цветное, перламутровое или металлизированное покрытие, и постоянное яркое солнце со временем может изменить его оттенок.',
+					uk: 'Деякі намистини мають гарне кольорове, перламутрове чи металізоване покриття, і постійне яскраве сонце з часом може змінити його відтінок.'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: '🌸 Perfume and cream first - jewellery after',
+					pt: '🌸 Primeiro o perfume e o creme - depois a joia',
+					ru: '🌸 Сначала духи и крем - потом украшение',
+					uk: '🌸 Спочатку парфуми і крем - потім прикраса'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "It's a very small habit, but it helps keep jewellery looking beautiful for much longer.",
+					pt: 'É um hábito muito simples, mas ajuda a manter as joias bonitas por muito mais tempo.',
+					ru: 'Это совсем маленькая привычка, но она помогает сохранить украшения красивыми намного дольше.',
+					uk: 'Це зовсім невелика звичка, але вона допомагає зберегти прикраси гарними набагато довше.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'First apply your cream, perfume, hairspray or other cosmetics. Wait a little, and only then put on your bracelet, ring or other piece of jewellery.',
+					pt: 'Primeiro aplique o creme, o perfume, o laquê ou outra cosmética. Espere um pouco e só depois coloque a pulseira, o anel ou outra joia.',
+					ru: 'Сначала нанесите крем, духи, лак для волос или другую косметику. Подождите немного, а уже потом надевайте браслет, кольцо или другое украшение.',
+					uk: 'Спочатку нанесіть крем, парфуми, лак для волосся чи іншу косметику. Трохи зачекайте, а вже потім надягайте браслет, кільце чи іншу прикрасу.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Try to keep perfume and cosmetics from getting directly onto the beads. Some coatings are quite delicate and can gradually lose their shine.',
+					pt: 'Tente evitar que o perfume e os cosméticos caiam diretamente sobre as contas. Alguns revestimentos são bastante delicados e podem perder o brilho aos poucos.',
+					ru: 'Старайтесь, чтобы духи и косметические средства не попадали прямо на бусины. Некоторые покрытия довольно нежные и могут постепенно потерять свой блеск.',
+					uk: 'Намагайтеся, щоб парфуми та косметичні засоби не потрапляли прямо на намистини. Деякі покриття доволі ніжні і можуть поступово втратити свій блиск.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/white-bead-blue-bicone-ring-bracelet/3.webp',
+				linkPath: '/products/white-bead-blue-bicone-ring-bracelet/',
+				width: 1254,
+				height: 1254,
+				alt: {
+					en: 'Matching ring with white beads and blue bicone accent, close-up',
+					pt: 'Anel a condizer de contas brancas com acento em bicone azul, pormenor',
+					uk: 'Кільце з білого бісеру та синього біконуса в комплекті, крупним планом',
+					ru: 'Кольцо из белого бисера и синего биконуса в комплекте, крупным планом'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: '👜 Beaded bags love gentle care too',
+					pt: '👜 As bolsas de contas também gostam de cuidado delicado',
+					ru: '👜 Сумочки из бусин тоже любят бережное отношение',
+					uk: '👜 Сумочки з намистин теж люблять дбайливе ставлення'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "A beaded bag shouldn't be washed or soaked in water.",
+					pt: 'Uma bolsa de contas não deve ser lavada nem molhada em água.',
+					ru: 'Сумочку из бусин не нужно стирать или замачивать в воде.',
+					uk: 'Сумочку з намистин не потрібно прати чи замочувати у воді.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'If it gets a little dusty, it is enough to gently wipe it with a soft dry cloth. If needed, you can use a slightly damp cloth, then let the bag dry well afterwards.',
+					pt: 'Se ficar um pouco empoeirada, basta limpá-la delicadamente com um pano macio e seco. Se necessário, pode usar um pano ligeiramente húmido e depois deixar a bolsa secar bem.',
+					ru: 'Если она немного запылилась, достаточно осторожно протереть её мягкой сухой салфеткой. При необходимости можно использовать слегка влажную ткань, а потом дать сумочке хорошо высохнуть.',
+					uk: "Якщо вона трохи запилилася, достатньо обережно протерти її м'якою сухою серветкою. За потреби можна скористатися злегка вологою тканиною, а потім дати сумочці добре висохнути."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "And one more piece of advice - don't overload a bag like this.",
+					pt: 'E mais um conselho meu - não sobrecarregue esta bolsa.',
+					ru: 'И ещё один мой совет - не перегружайте такую сумочку.',
+					uk: 'І ще одна моя порада - не перевантажуйте таку сумочку.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "Even though I try to use sturdy materials for my pieces, a beaded bag is still a handmade item. It's made for beautiful, useful little things, not for heavy items. 😊",
+					pt: 'Apesar de eu tentar usar materiais resistentes nas minhas peças, uma bolsa de contas continua a ser feita à mão. Ela foi criada para pequenos objetos bonitos e úteis, não para coisas pesadas. 😊',
+					ru: 'Несмотря на то что для своих изделий я стараюсь использовать прочные материалы, сумочка из бусин всё-таки остаётся ручной работой. Она создана для красивых и нужных мелочей, а не для тяжёлых вещей. 😊',
+					uk: 'Попри те, що для своїх виробів я намагаюся використовувати міцні матеріали, сумочка з намистин все ж залишається ручною роботою. Вона створена для гарних і потрібних дрібничок, а не для важких речей. 😊'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/beaded-evening-bag/1.webp',
+				linkPath: '/products/beaded-evening-bag/',
+				width: 1086,
+				height: 1448,
+				alt: {
+					en: 'Pearl Tenderness beaded bag with pearls and satin ribbon',
+					pt: 'Bolsa Ternura de Pérolas com pérolas e fita de cetim',
+					uk: 'Сумочка «Перлинна ніжність» з перлин та атласної стрічки',
+					ru: 'Сумочка «Жемчужная нежность» из жемчуга с атласной лентой'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/black-beaded-coin-purse/2.webp',
+				linkPath: '/products/black-beaded-coin-purse/',
+				width: 1280,
+				height: 1067,
+				alt: {
+					en: 'Black beaded heart-shaped coin purse clipped to a black leather bag',
+					pt: 'Bolsa moedeiro preta em forma de coração, presa a uma bolsa preta de cabedal',
+					uk: 'Чорна сумочка-гаманець у формі серця на чорній шкіряній сумці',
+					ru: 'Чёрная сумочка-монетница в форме сердца на чёрной кожаной сумке'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: '🧼 Skip harsh cleaning products',
+					pt: '🧼 Não use produtos de limpeza fortes',
+					ru: '🧼 Не нужно использовать сильные чистящие средства',
+					uk: '🧼 Не варто використовувати сильні миючі засоби'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Sometimes you want to give a piece a really good clean so it shines again. But this is exactly where it is best not to overdo it.',
+					pt: 'Às vezes apetece limpar bem uma joia para que volte a brilhar. Mas é aqui que convém não exagerar.',
+					ru: 'Иногда хочется хорошенько почистить украшение, чтобы оно снова блестело. Но здесь как раз лучше не переусердствовать.',
+					uk: 'Іноді хочеться добряче почистити прикрасу, щоб вона знову заблищала. Але тут якраз краще не перестаратися.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Alcohol, acetone, dish soap and other household cleaning products are best kept for other purposes.',
+					pt: 'O álcool, a acetona, o detergente da loiça e outros produtos de limpeza domésticos são melhor guardados para outros fins.',
+					ru: 'Спирт, ацетон, средства для мытья посуды и другие бытовые чистящие средства лучше оставить для других целей.',
+					uk: 'Спирт, ацетон, засоби для миття посуду та інші побутові миючі засоби краще залишити для інших цілей.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'In most cases, a soft dry cloth is all seed beads and beads really need.',
+					pt: 'Na maioria dos casos, um pano macio e seco é suficiente para o bisel e as contas.',
+					ru: 'В большинстве случаев бисеру и бусинам достаточно мягкой сухой салфетки.',
+					uk: "У більшості випадків бісеру та намистинам достатньо м'якої сухої серветки."
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: '📦 How I recommend storing your pieces',
+					pt: '📦 Como aconselho guardar as peças',
+					ru: '📦 Как я советую хранить изделия',
+					uk: '📦 Як я раджу зберігати вироби'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Best of all is a dry place, kept separate from other jewellery.',
+					pt: 'O ideal é um local seco, separado das outras joias.',
+					ru: 'Лучше всего - в сухом месте, отдельно от других украшений.',
+					uk: 'Найкраще - у сухому місці, окремо від інших прикрас.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "You can put a piece in a small box or a soft pouch. That way the beads won't constantly rub against metal, chains and other jewellery, and are less likely to get scratched.",
+					pt: 'Pode colocar a peça numa caixinha ou num saquinho macio. Assim, as contas não ficam a esfregar constantemente em metal, correntes e outras joias, e correm menos risco de riscar.',
+					ru: 'Можно положить изделие в небольшую коробочку или мягкий мешочек. Тогда бусины не будут постоянно тереться о металл, цепочки и другие украшения и меньше рискуют поцарапаться.',
+					uk: "Можна покласти виріб у невелику коробочку або м'який мішечок. Тоді намистини не будуть постійно тертися об метал, ланцюжки та інші прикраси і менше ризикують подряпатися."
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "The bathroom, though, isn't the best place to keep them - it's too humid there.",
+					pt: 'Já a casa de banho não é muito adequada para guardar - é demasiado húmida.',
+					ru: 'А вот ванная комната для хранения не очень подходит - там слишком влажно.',
+					uk: 'А от ванна кімната для зберігання не дуже підходить - там занадто волого.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "I'd suggest storing a beaded bag so that it can simply lie or stand without anything pressing down on it. That way it will keep its shape for longer.",
+					pt: 'Sugiro guardar a bolsa de contas de forma que fique deitada ou em pé sem nada a fazer pressão em cima. Assim, mantém a forma por mais tempo.',
+					ru: 'Сумочку из бусин я бы советовала хранить так, чтобы она спокойно лежала или стояла и сверху на неё ничего не давило. Тогда она дольше сохранит свою форму.',
+					uk: 'Сумочку з намистин я б радила зберігати так, щоб вона спокійно лежала або стояла і зверху на неї нічого не тиснуло. Тоді вона довше збереже свою форму.'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/white-pearl-bead-necklace/1.webp',
+				linkPath: '/products/white-pearl-bead-necklace/',
+				width: 1086,
+				height: 1448,
+				alt: {
+					en: 'Necklace of white faux pearls and seed beads',
+					pt: 'Colar de pérolas brancas e miçangas',
+					uk: 'Намисто з білих штучних перлин і бісеру',
+					ru: 'Колье из белого искусственного жемчуга и бисера'
+				}
+			},
+			{
+				type: 'h2',
+				text: {
+					en: '❤️ And most important of all - wear your favourite things',
+					pt: '❤️ E o mais importante - use as suas peças favoritas',
+					ru: '❤️ И самое главное - носите свои любимые вещи',
+					uk: '❤️ І найголовніше - носіть свої улюблені речі'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: "I really don't want you to come away from all this advice thinking that beadwork should be put in a box and only brought out for big occasions. 😊",
+					pt: 'Não quero, de todo, que depois de todos estes conselhos vos pareça que as peças de bisel devem ficar guardadas numa caixa e só sair em grandes ocasiões. 😊',
+					ru: 'Я совсем не хочу, чтобы после всех этих советов вам показалось, что изделия из бисера нужно положить в коробочку и доставать только по большим праздникам. 😊',
+					uk: 'Я зовсім не хочу, щоб після всіх цих порад вам здалося, що вироби з бісеру треба покласти в коробочку і діставати тільки на великі свята. 😊'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Quite the opposite!',
+					pt: 'Muito pelo contrário!',
+					ru: 'Совсем наоборот!',
+					uk: 'Зовсім навпаки!'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Wear them, take them with you, pair them with your favourite clothes, give them as gifts, and enjoy them.',
+					pt: 'Usem-nas, levem-nas convosco, combinem-nas com a roupa que mais gostam, ofereçam-nas e desfrutem delas.',
+					ru: 'Носите их, берите с собой, сочетайте с любимой одеждой, дарите и получайте удовольствие.',
+					uk: 'Носіть їх, беріть із собою, поєднуйте з улюбленим одягом, даруйте і отримуйте задоволення.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'Just treat handmade pieces with a little bit of care.',
+					pt: 'Basta tratar as peças artesanais com um pouco de cuidado.',
+					ru: 'Просто относитесь к ручной работе с небольшой заботой.',
+					uk: 'Просто ставтеся до ручної роботи з невеликою турботою.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'And then your favourite bracelet, a little coin purse or a beaded bag will keep delighting you with its colour and shine for a long time.',
+					pt: 'E assim, a pulseira favorita, a pequena bolsa-moedeiro ou a bolsa de contas continuarão a alegrar-vos com a sua cor e brilho por muito tempo.',
+					ru: 'И тогда любимый браслет, маленькая сумочка-монетница или сумочка из бусин ещё долго будут радовать вас своим цветом и блеском.',
+					uk: 'І тоді улюблений браслет, маленька сумочка-монетниця чи сумочка з намистин ще довго будуть радувати вас своїм кольором і блиском.'
+				}
+			},
+			{
+				type: 'p',
+				text: {
+					en: 'After all, things made by hand also love a little care in return. ❤️',
+					pt: 'Afinal, as coisas feitas à mão também gostam um pouco de ser cuidadas. ❤️',
+					ru: 'Ведь вещи, сделанные руками, тоже немного любят, когда о них заботятся. ❤️',
+					uk: 'Адже речі, зроблені руками, теж трохи люблять, коли про них піклуються. ❤️'
+				}
+			},
+			{
+				type: 'img',
+				src: '/images/products/bright-mini-bag-for-girl/2.webp',
+				linkPath: '/products/bright-mini-bag-for-girl/',
+				width: 1448,
+				height: 1086,
+				alt: {
+					en: 'Bright mini beaded bag with matching beaded bracelet',
+					pt: 'Mini-bolsa em contas de cores vivas com bracelete em contas a combinar',
+					uk: 'Яскрава міні-сумочка з бісеру з відповідним браслетом',
+					ru: 'Яркая мини-сумочка из бисера с подходящим браслетом'
+				}
+			}
+		]
+	},
+	{
 		slug: 'beaded-mini-coin-purses',
 		tagKey: 'journal_tagWorkshop',
 		date: '2026-09-24',
 		readMinutes: 5,
-		featured: true,
 		title: {
 			en: 'My little beaded coin purses',
 			pt: 'As minhas pequenas bolsas-moedeiro de contas',
@@ -1602,894 +2922,6 @@ export const journalPosts = [
 					pt: 'Assim, as minhas pequenas bolsas-moedeiro ganharam a sua própria história. ❤️',
 					ru: 'Так мои маленькие сумочки-монетницы получили свою собственную историю. ❤️',
 					uk: 'Так мої маленькі сумочки-гаманці отримали свою власну історію. ❤️'
-				}
-			}
-		]
-	},
-	{
-		slug: 'caring-for-beadwork',
-		tagKey: 'journal_tagCare',
-		date: '2026-04-28',
-		readMinutes: 6,
-		title: {
-			en: 'How to keep beadwork jewellery beautiful for years',
-			pt: 'Como manter a beleza das joias em contas durante anos',
-			ru: 'Как сохранить красоту изделий из бисера и бусин надолго',
-			uk: 'Як надовго зберегти красу виробів із бісеру та намистин'
-		},
-		excerpt: {
-			en: 'Storage, cleaning, and what not to do so the thread lasts for years.',
-			pt: 'Armazenamento, limpeza e o que evitar para o fio durar anos.',
-			ru: 'Хранение, чистка и что точно не стоит делать, чтобы нить прослужила годы.',
-			uk: 'Зберігання, чищення і чого точно не варто робити, щоб нитка прослужила роки.'
-		},
-		body: [
-			{
-				type: 'p',
-				text: {
-					en: 'I love seed beads and beads for the way they play with light. Sometimes you pick up a finished piece, turn it toward the window - and it shines in a completely different way. ✨',
-					pt: 'Adoro o bisel e as contas pela forma como brincam com a luz. Às vezes pegamos numa peça pronta, viramo-la para a janela - e ela brilha de um jeito completamente diferente. ✨',
-					ru: 'Я очень люблю бисер и бусины за то, как они умеют играть со светом. Иногда возьмёшь готовое изделие в руки, повернёшь его к окну - и оно совсем по-другому засияет. ✨',
-					uk: 'Я дуже люблю бісер і намистини за те, як вони вміють грати зі світлом. Іноді береш готовий виріб у руки, повертаєш його до вікна - і він зовсім по-іншому починає сяяти. ✨'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'And of course, when you make something like this with your own hands, you want it to stay as beautiful, bright and shiny as it was on day one, for as long as possible.',
-					pt: 'E claro, quando fazemos uma peça assim com as nossas próprias mãos, queremos que ela continue tão bonita, vibrante e brilhante quanto no primeiro dia, pelo maior tempo possível.',
-					ru: 'И конечно, когда делаешь такую вещь своими руками, хочется, чтобы она как можно дольше оставалась такой же красивой, яркой и блестящей, как в первый день.',
-					uk: 'І звісно, коли робиш таку річ власними руками, хочеться, щоб вона якомога довше залишалася такою ж гарною, яскравою і блискучою, як у перший день.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "In fact, beadwork and beaded pieces don't need any complicated care. You just need to remember a few small rules. I'd like to share them with you.",
-					pt: 'Na verdade, as peças de bisel e contas não exigem cuidados complicados. Basta lembrar algumas pequenas regras. Quero partilhá-las convosco.',
-					ru: 'На самом деле изделия из бисера и бусин не требуют какого-то сложного ухода. Нужно просто помнить несколько небольших правил. Хочу поделиться ими с вами.',
-					uk: "Насправді вироби з бісеру та намистин не потребують якогось складного догляду. Потрібно просто пам'ятати кілька невеликих правил. Хочу поділитися ними з вами."
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/white-bead-blue-bicone-ring-bracelet/1.webp',
-				linkPath: '/products/white-bead-blue-bicone-ring-bracelet/',
-				width: 941,
-				height: 1672,
-				alt: {
-					en: 'White beaded bracelet with blue bicone accent',
-					pt: 'Pulseira de contas brancas com acento em bicone azul',
-					uk: 'Браслет із білого бісеру та синього біконуса',
-					ru: 'Браслет из белого бисера и синего биконуса'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: "💧 Seed beads and beads don't love water",
-					pt: '💧 O bisel e as contas não gostam muito de água',
-					ru: '💧 Бисер и бусины не очень любят воду',
-					uk: '💧 Бісер і намистини не дуже люблять воду'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "If it's a bracelet, ring or other piece of jewellery, it's best to take it off before a shower, a bath, or a trip to the pool.",
-					pt: 'Se for uma pulseira, anel ou outra joia, o melhor é tirá-la antes do duche, do banho ou de ir à piscina.',
-					ru: 'Если это браслет, кольцо или другое украшение, лучше снимать его перед душем, ванной или походом в бассейн.',
-					uk: 'Якщо це браслет, кільце чи інша прикраса, краще знімати її перед душем, ванною або походом у басейн.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "And I'd especially advise against swimming in jewellery in the sea. Salt, water and sun are a wonderful combination for us, but not the best one for beads. 😊",
-					pt: 'E, principalmente, não aconselho nadar no mar com joias postas. Sal, água e sol são uma combinação ótima para nós, mas não tanto para o bisel. 😊',
-					ru: 'И особенно я бы не советовала купаться в украшениях в море. Соль, вода и солнце - прекрасное сочетание для нас, но не самое лучшее для бисера. 😊',
-					uk: 'І особливо я б не радила купатися в прикрасах у морі. Сіль, вода і сонце - чудове поєднання для нас, але не найкраще для бісеру. 😊'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Even if nothing happens to the beads right away, over time their coating can lose its original shine, and the metal parts can darken.',
-					pt: 'Mesmo que nada aconteça às contas de imediato, com o tempo o revestimento pode perder o brilho original, e as partes metálicas podem escurecer.',
-					ru: 'Даже если с бусинами ничего не случится сразу, со временем их покрытие может потерять первоначальный блеск, а металлические детали - потемнеть.',
-					uk: 'Навіть якщо з намистинами нічого не станеться одразу, з часом їхнє покриття може втратити початковий блиск, а металеві деталі - потемніти.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "If a piece accidentally gets wet, it's not a big deal. Just gently blot it with a soft cloth and let it dry naturally.",
-					pt: 'Se uma peça se molhar por acidente, não há problema. Basta secá-la delicadamente com um pano macio e deixá-la secar naturalmente.',
-					ru: 'Если изделие случайно намокло, ничего страшного. Просто аккуратно промокните его мягкой салфеткой и оставьте высохнуть естественным образом.',
-					uk: "Якщо виріб випадково намок, нічого страшного. Просто акуратно промокніть його м'якою серветкою і дайте висохнути природним шляхом."
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/white-silver-princess-beaded-bracelet/1.webp',
-				linkPath: '/products/white-silver-princess-beaded-bracelet/',
-				width: 1448,
-				height: 1086,
-				alt: {
-					en: 'White and silver beaded bracelet',
-					pt: 'Pulseira em contas brancas e prateadas',
-					uk: 'Браслет з білого та срібного бісеру',
-					ru: 'Браслет из белого и серебристого бисера'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: "☀️ Don't leave it in bright sun for long",
-					pt: '☀️ Não deixe muito tempo ao sol forte',
-					ru: '☀️ Не оставляйте надолго на ярком солнце',
-					uk: '☀️ Не залишайте надовго на яскравому сонці'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Wearing jewellery in summer is, of course, absolutely fine - and encouraged!',
-					pt: 'Usar joias no verão é, claro, perfeitamente possível - e recomendado!',
-					ru: 'Носить украшения летом, конечно же, можно и нужно!',
-					uk: 'Носити прикраси влітку, звісно ж, можна і потрібно!'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "But I wouldn't recommend storing them where direct sunlight falls on them every day. For example, try not to leave a bracelet or a bag on a windowsill or in a car under the sun for long.",
-					pt: 'Mas não aconselho guardá-las onde a luz solar direta incide todos os dias. Por exemplo, evite deixar uma pulseira ou uma bolsa muito tempo no parapeito da janela ou dentro do carro ao sol.',
-					ru: 'Но хранить их там, где на них каждый день падают прямые солнечные лучи, я бы не советовала. Например, не стоит надолго оставлять браслет или сумочку на подоконнике или в машине под солнцем.',
-					uk: 'Але зберігати їх там, куди щодня потрапляють прямі сонячні промені, я б не радила. Наприклад, не варто надовго залишати браслет або сумочку на підвіконні чи в машині на сонці.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Some beads have a beautiful coloured, pearlescent or metallic coating, and constant bright sun can gradually change its shade over time.',
-					pt: 'Algumas contas têm um belo revestimento colorido, perolado ou metalizado, e o sol forte constante pode, com o tempo, alterar o seu tom.',
-					ru: 'Некоторые бусины имеют красивое цветное, перламутровое или металлизированное покрытие, и постоянное яркое солнце со временем может изменить его оттенок.',
-					uk: 'Деякі намистини мають гарне кольорове, перламутрове чи металізоване покриття, і постійне яскраве сонце з часом може змінити його відтінок.'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: '🌸 Perfume and cream first - jewellery after',
-					pt: '🌸 Primeiro o perfume e o creme - depois a joia',
-					ru: '🌸 Сначала духи и крем - потом украшение',
-					uk: '🌸 Спочатку парфуми і крем - потім прикраса'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "It's a very small habit, but it helps keep jewellery looking beautiful for much longer.",
-					pt: 'É um hábito muito simples, mas ajuda a manter as joias bonitas por muito mais tempo.',
-					ru: 'Это совсем маленькая привычка, но она помогает сохранить украшения красивыми намного дольше.',
-					uk: 'Це зовсім невелика звичка, але вона допомагає зберегти прикраси гарними набагато довше.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'First apply your cream, perfume, hairspray or other cosmetics. Wait a little, and only then put on your bracelet, ring or other piece of jewellery.',
-					pt: 'Primeiro aplique o creme, o perfume, o laquê ou outra cosmética. Espere um pouco e só depois coloque a pulseira, o anel ou outra joia.',
-					ru: 'Сначала нанесите крем, духи, лак для волос или другую косметику. Подождите немного, а уже потом надевайте браслет, кольцо или другое украшение.',
-					uk: 'Спочатку нанесіть крем, парфуми, лак для волосся чи іншу косметику. Трохи зачекайте, а вже потім надягайте браслет, кільце чи іншу прикрасу.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Try to keep perfume and cosmetics from getting directly onto the beads. Some coatings are quite delicate and can gradually lose their shine.',
-					pt: 'Tente evitar que o perfume e os cosméticos caiam diretamente sobre as contas. Alguns revestimentos são bastante delicados e podem perder o brilho aos poucos.',
-					ru: 'Старайтесь, чтобы духи и косметические средства не попадали прямо на бусины. Некоторые покрытия довольно нежные и могут постепенно потерять свой блеск.',
-					uk: 'Намагайтеся, щоб парфуми та косметичні засоби не потрапляли прямо на намистини. Деякі покриття доволі ніжні і можуть поступово втратити свій блиск.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/white-bead-blue-bicone-ring-bracelet/3.webp',
-				linkPath: '/products/white-bead-blue-bicone-ring-bracelet/',
-				width: 1254,
-				height: 1254,
-				alt: {
-					en: 'Matching ring with white beads and blue bicone accent, close-up',
-					pt: 'Anel a condizer de contas brancas com acento em bicone azul, pormenor',
-					uk: 'Кільце з білого бісеру та синього біконуса в комплекті, крупним планом',
-					ru: 'Кольцо из белого бисера и синего биконуса в комплекте, крупным планом'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: '👜 Beaded bags love gentle care too',
-					pt: '👜 As bolsas de contas também gostam de cuidado delicado',
-					ru: '👜 Сумочки из бусин тоже любят бережное отношение',
-					uk: '👜 Сумочки з намистин теж люблять дбайливе ставлення'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "A beaded bag shouldn't be washed or soaked in water.",
-					pt: 'Uma bolsa de contas não deve ser lavada nem molhada em água.',
-					ru: 'Сумочку из бусин не нужно стирать или замачивать в воде.',
-					uk: 'Сумочку з намистин не потрібно прати чи замочувати у воді.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'If it gets a little dusty, it is enough to gently wipe it with a soft dry cloth. If needed, you can use a slightly damp cloth, then let the bag dry well afterwards.',
-					pt: 'Se ficar um pouco empoeirada, basta limpá-la delicadamente com um pano macio e seco. Se necessário, pode usar um pano ligeiramente húmido e depois deixar a bolsa secar bem.',
-					ru: 'Если она немного запылилась, достаточно осторожно протереть её мягкой сухой салфеткой. При необходимости можно использовать слегка влажную ткань, а потом дать сумочке хорошо высохнуть.',
-					uk: "Якщо вона трохи запилилася, достатньо обережно протерти її м'якою сухою серветкою. За потреби можна скористатися злегка вологою тканиною, а потім дати сумочці добре висохнути."
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "And one more piece of advice - don't overload a bag like this.",
-					pt: 'E mais um conselho meu - não sobrecarregue esta bolsa.',
-					ru: 'И ещё один мой совет - не перегружайте такую сумочку.',
-					uk: 'І ще одна моя порада - не перевантажуйте таку сумочку.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "Even though I try to use sturdy materials for my pieces, a beaded bag is still a handmade item. It's made for beautiful, useful little things, not for heavy items. 😊",
-					pt: 'Apesar de eu tentar usar materiais resistentes nas minhas peças, uma bolsa de contas continua a ser feita à mão. Ela foi criada para pequenos objetos bonitos e úteis, não para coisas pesadas. 😊',
-					ru: 'Несмотря на то что для своих изделий я стараюсь использовать прочные материалы, сумочка из бусин всё-таки остаётся ручной работой. Она создана для красивых и нужных мелочей, а не для тяжёлых вещей. 😊',
-					uk: 'Попри те, що для своїх виробів я намагаюся використовувати міцні матеріали, сумочка з намистин все ж залишається ручною роботою. Вона створена для гарних і потрібних дрібничок, а не для важких речей. 😊'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/beaded-evening-bag/1.webp',
-				linkPath: '/products/beaded-evening-bag/',
-				width: 1086,
-				height: 1448,
-				alt: {
-					en: 'Pearl Tenderness beaded bag with pearls and satin ribbon',
-					pt: 'Bolsa Ternura de Pérolas com pérolas e fita de cetim',
-					uk: 'Сумочка «Перлинна ніжність» з перлин та атласної стрічки',
-					ru: 'Сумочка «Жемчужная нежность» из жемчуга с атласной лентой'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/black-beaded-coin-purse/2.webp',
-				linkPath: '/products/black-beaded-coin-purse/',
-				width: 1280,
-				height: 1067,
-				alt: {
-					en: 'Black beaded heart-shaped coin purse clipped to a black leather bag',
-					pt: 'Bolsa moedeiro preta em forma de coração, presa a uma bolsa preta de cabedal',
-					uk: 'Чорна сумочка-гаманець у формі серця на чорній шкіряній сумці',
-					ru: 'Чёрная сумочка-монетница в форме сердца на чёрной кожаной сумке'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: '🧼 Skip harsh cleaning products',
-					pt: '🧼 Não use produtos de limpeza fortes',
-					ru: '🧼 Не нужно использовать сильные чистящие средства',
-					uk: '🧼 Не варто використовувати сильні миючі засоби'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Sometimes you want to give a piece a really good clean so it shines again. But this is exactly where it is best not to overdo it.',
-					pt: 'Às vezes apetece limpar bem uma joia para que volte a brilhar. Mas é aqui que convém não exagerar.',
-					ru: 'Иногда хочется хорошенько почистить украшение, чтобы оно снова блестело. Но здесь как раз лучше не переусердствовать.',
-					uk: 'Іноді хочеться добряче почистити прикрасу, щоб вона знову заблищала. Але тут якраз краще не перестаратися.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Alcohol, acetone, dish soap and other household cleaning products are best kept for other purposes.',
-					pt: 'O álcool, a acetona, o detergente da loiça e outros produtos de limpeza domésticos são melhor guardados para outros fins.',
-					ru: 'Спирт, ацетон, средства для мытья посуды и другие бытовые чистящие средства лучше оставить для других целей.',
-					uk: 'Спирт, ацетон, засоби для миття посуду та інші побутові миючі засоби краще залишити для інших цілей.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'In most cases, a soft dry cloth is all seed beads and beads really need.',
-					pt: 'Na maioria dos casos, um pano macio e seco é suficiente para o bisel e as contas.',
-					ru: 'В большинстве случаев бисеру и бусинам достаточно мягкой сухой салфетки.',
-					uk: "У більшості випадків бісеру та намистинам достатньо м'якої сухої серветки."
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: '📦 How I recommend storing your pieces',
-					pt: '📦 Como aconselho guardar as peças',
-					ru: '📦 Как я советую хранить изделия',
-					uk: '📦 Як я раджу зберігати вироби'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Best of all is a dry place, kept separate from other jewellery.',
-					pt: 'O ideal é um local seco, separado das outras joias.',
-					ru: 'Лучше всего - в сухом месте, отдельно от других украшений.',
-					uk: 'Найкраще - у сухому місці, окремо від інших прикрас.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "You can put a piece in a small box or a soft pouch. That way the beads won't constantly rub against metal, chains and other jewellery, and are less likely to get scratched.",
-					pt: 'Pode colocar a peça numa caixinha ou num saquinho macio. Assim, as contas não ficam a esfregar constantemente em metal, correntes e outras joias, e correm menos risco de riscar.',
-					ru: 'Можно положить изделие в небольшую коробочку или мягкий мешочек. Тогда бусины не будут постоянно тереться о металл, цепочки и другие украшения и меньше рискуют поцарапаться.',
-					uk: "Можна покласти виріб у невелику коробочку або м'який мішечок. Тоді намистини не будуть постійно тертися об метал, ланцюжки та інші прикраси і менше ризикують подряпатися."
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "The bathroom, though, isn't the best place to keep them - it's too humid there.",
-					pt: 'Já a casa de banho não é muito adequada para guardar - é demasiado húmida.',
-					ru: 'А вот ванная комната для хранения не очень подходит - там слишком влажно.',
-					uk: 'А от ванна кімната для зберігання не дуже підходить - там занадто волого.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "I'd suggest storing a beaded bag so that it can simply lie or stand without anything pressing down on it. That way it will keep its shape for longer.",
-					pt: 'Sugiro guardar a bolsa de contas de forma que fique deitada ou em pé sem nada a fazer pressão em cima. Assim, mantém a forma por mais tempo.',
-					ru: 'Сумочку из бусин я бы советовала хранить так, чтобы она спокойно лежала или стояла и сверху на неё ничего не давило. Тогда она дольше сохранит свою форму.',
-					uk: 'Сумочку з намистин я б радила зберігати так, щоб вона спокійно лежала або стояла і зверху на неї нічого не тиснуло. Тоді вона довше збереже свою форму.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/white-pearl-bead-necklace/1.webp',
-				linkPath: '/products/white-pearl-bead-necklace/',
-				width: 1086,
-				height: 1448,
-				alt: {
-					en: 'Necklace of white faux pearls and seed beads',
-					pt: 'Colar de pérolas brancas e miçangas',
-					uk: 'Намисто з білих штучних перлин і бісеру',
-					ru: 'Колье из белого искусственного жемчуга и бисера'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: '❤️ And most important of all - wear your favourite things',
-					pt: '❤️ E o mais importante - use as suas peças favoritas',
-					ru: '❤️ И самое главное - носите свои любимые вещи',
-					uk: '❤️ І найголовніше - носіть свої улюблені речі'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "I really don't want you to come away from all this advice thinking that beadwork should be put in a box and only brought out for big occasions. 😊",
-					pt: 'Não quero, de todo, que depois de todos estes conselhos vos pareça que as peças de bisel devem ficar guardadas numa caixa e só sair em grandes ocasiões. 😊',
-					ru: 'Я совсем не хочу, чтобы после всех этих советов вам показалось, что изделия из бисера нужно положить в коробочку и доставать только по большим праздникам. 😊',
-					uk: 'Я зовсім не хочу, щоб після всіх цих порад вам здалося, що вироби з бісеру треба покласти в коробочку і діставати тільки на великі свята. 😊'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Quite the opposite!',
-					pt: 'Muito pelo contrário!',
-					ru: 'Совсем наоборот!',
-					uk: 'Зовсім навпаки!'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Wear them, take them with you, pair them with your favourite clothes, give them as gifts, and enjoy them.',
-					pt: 'Usem-nas, levem-nas convosco, combinem-nas com a roupa que mais gostam, ofereçam-nas e desfrutem delas.',
-					ru: 'Носите их, берите с собой, сочетайте с любимой одеждой, дарите и получайте удовольствие.',
-					uk: 'Носіть їх, беріть із собою, поєднуйте з улюбленим одягом, даруйте і отримуйте задоволення.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Just treat handmade pieces with a little bit of care.',
-					pt: 'Basta tratar as peças artesanais com um pouco de cuidado.',
-					ru: 'Просто относитесь к ручной работе с небольшой заботой.',
-					uk: 'Просто ставтеся до ручної роботи з невеликою турботою.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'And then your favourite bracelet, a little coin purse or a beaded bag will keep delighting you with its colour and shine for a long time.',
-					pt: 'E assim, a pulseira favorita, a pequena bolsa-moedeiro ou a bolsa de contas continuarão a alegrar-vos com a sua cor e brilho por muito tempo.',
-					ru: 'И тогда любимый браслет, маленькая сумочка-монетница или сумочка из бусин ещё долго будут радовать вас своим цветом и блеском.',
-					uk: 'І тоді улюблений браслет, маленька сумочка-монетниця чи сумочка з намистин ще довго будуть радувати вас своїм кольором і блиском.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'After all, things made by hand also love a little care in return. ❤️',
-					pt: 'Afinal, as coisas feitas à mão também gostam um pouco de ser cuidadas. ❤️',
-					ru: 'Ведь вещи, сделанные руками, тоже немного любят, когда о них заботятся. ❤️',
-					uk: 'Адже речі, зроблені руками, теж трохи люблять, коли про них піклуються. ❤️'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/products/bright-mini-bag-for-girl/2.webp',
-				linkPath: '/products/bright-mini-bag-for-girl/',
-				width: 1448,
-				height: 1086,
-				alt: {
-					en: 'Bright mini beaded bag with matching beaded bracelet',
-					pt: 'Mini-bolsa em contas de cores vivas com bracelete em contas a combinar',
-					uk: 'Яскрава міні-сумочка з бісеру з відповідним браслетом',
-					ru: 'Яркая мини-сумочка из бисера с подходящим браслетом'
-				}
-			}
-		]
-	},
-	{
-		slug: 'lace-phone-pouch',
-		tagKey: 'journal_tagWorkshop',
-		date: '2026-10-22',
-		readMinutes: 5,
-		title: {
-			en: 'From a lace idea to a phone pouch. Oh-la-la! ❤️',
-			pt: 'De uma ideia rendada a uma bolsa para telemóvel. Oh-la-la! ❤️',
-			ru: 'От кружевной идеи до сумочки для телефона. И Оля-ля! ❤️',
-			uk: 'Від ажурної ідеї до сумочки для телефону. І Оля-ля! ❤️'
-		},
-		excerpt: {
-			en: 'How a heart-shaped lace pattern turned into a phone pouch - with a felt lining, a twisted cord strap and tiny rose buttons.',
-			pt: 'Como um padrão rendado em forma de coração se tornou numa bolsa para telemóvel - com forro em feltro, alça de cordão trançado e botões em forma de rosa.',
-			ru: 'Как кружевная схема в форме сердечка превратилась в ажурную сумочку для телефона - с фетровой подкладкой, витым шнуром и пуговицами-розочками.',
-			uk: 'Як ажурна схема у формі сердечка перетворилася на сумочку для телефону - з фетровою підкладкою, витим шнуром і ґудзиками-трояндочками.'
-		},
-		body: [
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/01-finished-bag.webp',
-				width: 1024,
-				height: 1536,
-				alt: {
-					en: 'The finished lace phone pouch with a long twisted-cord strap',
-					pt: 'A bolsa rendada para telemóvel terminada, com alça longa de cordão trançado',
-					ru: 'Готовая ажурная сумочка для телефона с длинной витой ручкой',
-					uk: 'Готова ажурна сумочка для телефону з довгою витою ручкою'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Sometimes a new piece begins completely unexpectedly. You see a beautiful pattern, admire it, and think: "Why not give it a try?"',
-					pt: 'Por vezes, uma peça nova começa de forma completamente inesperada. Vemos um padrão bonito, ficamos a admirá-lo e pensamos: "E porque não tentar?"',
-					ru: 'Иногда новая работа начинается совершенно неожиданно. Увидишь красивый узор, залюбуешься и подумаешь: «А почему бы не попробовать?»',
-					uk: 'Іноді нова робота починається зовсім несподівано. Побачиш красивий візерунок, замилуєшся і подумаєш: «А чому б не спробувати?»'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "That's exactly how the story of my new little bag began.",
-					pt: 'Foi assim que começou também a história da minha nova bolsa.',
-					ru: 'Вот так началась и история моей новой сумочки.',
-					uk: 'Так почалася і історія моєї нової сумочки.'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'It all started with a lace heart',
-					pt: 'Tudo começou com um coração de crochê',
-					ru: 'Всё началось с кружевного сердечка',
-					uk: 'Все почалося з ажурного сердечка'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'One day I came across a pattern for an unusual crocheted bag. Delicate, lacy, with beautiful scalloped edges, it caught my eye right away. I especially loved its shape - it looked a little like a heart.',
-					pt: 'Um dia encontrei um padrão para uma bolsa de crochê pouco comum. Delicada, rendada, com bordas bonitas em forma de concha, chamou-me logo a atenção. Gostei especialmente da sua forma - parecida com um coração.',
-					ru: 'Однажды мне попалась схема необычной сумочки, связанной крючком. Нежная, ажурная, с красивыми кружевными краями, она сразу привлекла моё внимание. Особенно понравилась её форма - немного напоминающая сердечко.',
-					uk: "Якось мені потрапила схема незвичної сумочки, зв'язаної гачком. Нiжна, ажурна, з гарними мереживними краями, вона відразу привернула мою увагу. Особливо сподобалася її форма - трохи схожа на сердечко."
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/02-pattern-idea.webp',
-				width: 853,
-				height: 1280,
-				alt: {
-					en: 'The crochet chart for the heart pattern, with a stitch-symbol legend, that started the idea',
-					pt: 'O esquema de crochê do coração, com legenda de pontos, que deu origem à ideia',
-					ru: 'Схема вязания сердечка с условными обозначениями, с которой началась идея',
-					uk: "Схема в'язання сердечка з умовними позначеннями, з якої почалася ідея"
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'But looking at the pattern, I started thinking: "What beauty! What if I made a bag like this not just pretty, but useful too?"',
-					pt: 'Mas, ao olhar para o padrão, pensei: "Que lindo! E se fizesse uma bolsa assim não só bonita, mas também útil?"',
-					ru: 'Но, рассматривая схему, я задумалась: «Какая красота! А что, если сделать такую сумочку не только нарядной, но и полезной?»',
-					uk: 'Але, розглядаючи схему, я задумалася: «Яка краса! А що, якщо зробити таку сумочку не тільки гарною, а й корисною?»'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'For example, one you could carry a phone in. Sometimes you just want to go for a walk without a big bag, but you still need your phone close at hand.',
-					pt: 'Por exemplo, uma em que se pudesse levar o telemóvel. Às vezes apetece sair para um passeio sem uma bolsa grande, mas o telemóvel continua a ser preciso à mão.',
-					ru: 'Например, чтобы в ней можно было носить телефон. Ведь иногда так хочется выйти на прогулку налегке, не брать с собой большую сумку, а телефон всё-таки должен быть под рукой.',
-					uk: 'Наприклад, щоб у ній можна було носити телефон. Бо іноді так хочеться вийти на прогулянку без великої сумки, а телефон все одно має бути під рукою.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "And that's when my little creative experiments began!",
-					pt: 'E foi aí que começaram as minhas pequenas experiências criativas!',
-					ru: 'И тут начались мои маленькие творческие эксперименты!',
-					uk: 'І тут почалися мої маленькі творчі експерименти!'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'When the pattern starts to change',
-					pt: 'Quando o padrão começa a mudar',
-					ru: 'Когда узор начинает меняться',
-					uk: 'Коли візерунок починає змінюватися'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'The original design was very pretty, but quite airy and delicate. For a phone, a bag like that seemed too fragile to me.',
-					pt: 'O desenho original era muito bonito, mas bastante leve e delicado. Para um telemóvel, essa bolsa pareceu-me demasiado frágil.',
-					ru: 'Первоначальный рисунок был очень красивым, но довольно воздушным и нежным. Для телефона такая сумочка показалась мне слишком хрупкой.',
-					uk: 'Первісний малюнок був дуже гарним, але досить повітряним і нiжним. Для телефону така сумочка здалася мені занадто крихкою.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'So I decided to adjust the pattern a little: I added similar crochet elements and widened the lace to get the bag to the size I needed.',
-					pt: 'Por isso decidi alterar um pouco o padrão: adicionei elementos de crochê semelhantes e alarguei o rendado para que a bolsa ficasse com o tamanho certo.',
-					ru: 'Поэтому я решила немного изменить схему: добавила похожие элементы вязания и расширила ажурный узор, чтобы сумочка получилась нужного размера.',
-					uk: "Тому я вирішила трохи змінити схему: додала схожі елементи в'язання і розширила ажурний візерунок, щоб сумочка вийшла потрібного розміру."
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/03-start-of-crochet.webp',
-				width: 1312,
-				height: 1199,
-				alt: {
-					en: 'The first rows of the future bag, yarn and hook',
-					pt: 'As primeiras carreiras da futura bolsa, fio e agulha',
-					ru: 'Первые ряды будущей сумочки, нитки и крючок',
-					uk: 'Перші ряди майбутньої сумочки, нитки та гачок'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Stitch by stitch, row by row - and the lace fabric gradually took on a new shape. I wanted to keep the lightness and beauty of the original design, but make the bag more practical for everyday use.',
-					pt: 'Ponto a ponto, carreira a carreira - e o tecido rendado foi ganhando pouco a pouco uma nova forma. Queria manter a leveza e a beleza do desenho original, mas tornar a bolsa mais prática para o dia a dia.',
-					ru: 'Петелька за петелькой, ряд за рядом - и кружевное полотно постепенно приобретало новую форму. Мне хотелось сохранить лёгкость и красоту первоначального рисунка, но сделать сумочку более удобной для повседневного использования.',
-					uk: 'Петелька за петелькою, ряд за рядом - і ажурне полотно поступово набувало нової форми. Мені хотілося зберегти легкість і красу первісного малюнка, але зробити сумочку зручнішою для повсякденного використання.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/04-lace-pattern.webp',
-				width: 1145,
-				height: 1374,
-				alt: {
-					en: 'A lace detail of the future bag against a light background',
-					pt: 'Um detalhe rendado da futura bolsa sobre um fundo claro',
-					ru: 'Ажурная деталь будущей сумочки на светлом фоне',
-					uk: 'Ажурна деталь майбутньої сумочки на світлому тлі'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'And I think it worked!',
-					pt: 'E acho que resultou!',
-					ru: 'И, кажется, у меня получилось!',
-					uk: 'І, здається, у мене вийшло!'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'A little secret inside',
-					pt: 'Um pequeno segredo por dentro',
-					ru: 'Маленький секрет внутри',
-					uk: 'Маленький секрет усередині'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Once the main part was ready, the next question came up: how do I protect the phone without hiding the pretty lace pattern?',
-					pt: 'Quando a parte principal ficou pronta, surgiu a próxima questão: como proteger o telemóvel sem esconder o bonito padrão rendado?',
-					ru: 'Когда основная часть была готова, возник следующий вопрос: как защитить телефон и при этом не закрыть красивый ажурный узор?',
-					uk: 'Коли основна частина була готова, виникло наступне питання: як захистити телефон і при цьому не закрити гарний ажурний візерунок?'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'The solution turned out to be quite simple - felt! I made a light-coloured felt lining that gave the bag its shape and sturdiness.',
-					pt: 'A solução acabou por ser bastante simples - feltro! Fiz um forro de feltro claro que deu à bolsa a sua forma e firmeza.',
-					ru: 'Решение нашлось довольно простое - фетр! Я сделала светлую фетровую подкладку, которая придала сумочке форму и плотность.',
-					uk: 'Рішення знайшлося досить просте - фетр! Я зробила світлу фетрову підкладку, яка надала сумочці форми і щільності.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/06-lining-inside.webp',
-				width: 1086,
-				height: 1448,
-				alt: {
-					en: 'Inside the bag: the light felt lining and where the cord attaches',
-					pt: 'Por dentro da bolsa: o forro de feltro claro e a fixação do cordão',
-					ru: 'Внутри сумочки: светлая фетровая подкладка и крепление шнура',
-					uk: 'Усередині сумочки: світла фетрова підкладка і кріплення шнура'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "And a little miracle happened: against the light background, the lace pattern looked even more striking! Now the phone doesn't touch the lace crochet directly, and the bag itself holds its shape much better.",
-					pt: 'E aconteceu um pequeno milagre: sobre o fundo claro, o padrão rendado ficou ainda mais expressivo! Agora o telemóvel já não toca diretamente no crochê rendado, e a própria bolsa mantém melhor a forma.',
-					ru: 'И произошло маленькое чудо: на светлом фоне кружевной рисунок стал выглядеть ещё выразительнее! Теперь телефон не соприкасается непосредственно с ажурным вязанием, а сама сумочка лучше держит форму.',
-					uk: "І сталося маленьке диво: на світлому тлі ажурний малюнок став виглядати ще виразніше! Тепер телефон не торкається безпосередньо ажурного в'язання, а сама сумочка краще тримає форму."
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'Pretty? Yes! Practical? Also yes!',
-					pt: 'Bonito? Sim! Prático? Também sim!',
-					ru: 'Красиво? Да! Практично? Тоже да!',
-					uk: 'Красиво? Так! Практично? Теж так!'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'And what about the strap?',
-					pt: 'E a alça?',
-					ru: 'А как же ручка?',
-					uk: 'А як же ручка?'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'The strap needed a bit of imagination too. I chose a beautiful twisted cord in a soft shade that matched the yarn colour.',
-					pt: 'A alça também precisou de alguma imaginação. Escolhi um bonito cordão trançado num tom suave, a condizer com a cor do fio.',
-					ru: 'С ручкой тоже пришлось немного пофантазировать. Я выбрала красивый витой шнур нежного оттенка, подходящего к цвету ниток.',
-					uk: 'З ручкою теж довелося трохи поекспериментувати. Я обрала гарний витий шнур нiжного відтінку, що підходив до кольору ниток.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/05-materials.webp',
-				width: 1312,
-				height: 1199,
-				alt: {
-					en: 'The yarn and twisted cord used for the bag',
-					pt: 'O fio e o cordão trançado usados na bolsa',
-					ru: 'Нитки и витой шнур, использованные для сумочки',
-					uk: 'Нитки і витий шнур, використані для сумочки'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'To make the attachment neat, I placed the cord between the layers of the felt lining. Decorative metal connectors helped finish it off nicely and keep the twists together.',
-					pt: 'Para que a fixação ficasse arrumada, coloquei o cordão entre as camadas do forro de feltro. Conectores metálicos decorativos ajudaram a acabá-lo bem e a manter as voltas juntas.',
-					ru: 'Чтобы крепление получилось аккуратным, расположила шнур между деталями фетровой подкладки. А декоративные металлические соединители помогли красиво оформить его и удержать витки вместе.',
-					uk: "Щоб кріплення вийшло акуратним, я розташувала шнур між деталями фетрової підкладки. А декоративні металеві з'єднувачі допомогли красиво оформити його і утримати витки разом."
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'The result was a comfortable, long strap that lets the bag be worn over the shoulder.',
-					pt: 'O resultado foi uma alça longa e confortável, que permite usar a bolsa a tiracolo.',
-					ru: 'Получилась удобная длинная ручка, благодаря которой сумочку можно носить на плече.',
-					uk: 'Вийшла зручна довга ручка, завдяки якій сумочку можна носити на плечі.'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'The finishing touches - tiny roses',
-					pt: 'Os últimos toques - pequenas rosas',
-					ru: 'Последние штрихи - маленькие розочки',
-					uk: 'Останні штрихи - маленькі трояндочки'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'And what would a lace bag be without a little decoration? For the clasp, I chose pretty sew-on metal buttons shaped like tiny roses. They suited the delicate pattern perfectly.',
-					pt: 'E que bolsa rendada seria sem um pouco de decoração? Para o fecho, escolhi bonitos botões metálicos de costura em forma de pequenas rosas. Combinaram perfeitamente com o padrão delicado.',
-					ru: 'Ну и какая же кружевная сумочка без украшений? Для застёжки я выбрала красивые пришивные металлические пуговицы в форме маленьких розочек. Они прекрасно подошли к нежному узору.',
-					uk: 'Ну і яка ж ажурна сумочка без прикрас? Для застібки я обрала гарні металеві ґудзики у формі маленьких трояндочок. Вони чудово підійшли до нiжного візерунка.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/07-flap-and-clasp.webp',
-				width: 1086,
-				height: 1448,
-				alt: {
-					en: 'The flap of the bag and the rose-shaped buttons, against a light background',
-					pt: 'A pala da bolsa e os botões em forma de rosa, sobre um fundo claro',
-					ru: 'Клапан сумочки и пришивные пуговицы-розочки на светлом фоне',
-					uk: 'Клапан сумочки та ґудзики-трояндочки на світлому тлі'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'One more little rose decorated the bottom of the bag, like a final touch to this lace story.',
-					pt: 'Mais uma pequena rosa decorou a parte inferior da bolsa, como um ponto final nesta história de crochê.',
-					ru: 'Ещё одна розочка украсила нижнюю часть сумочки, словно поставив последнюю точку в этой кружевной истории.',
-					uk: 'Ще одна трояндочка прикрасила нижню частину сумочки, наче поставивши останню крапку в цій ажурній історії.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/08-back-side.webp',
-				width: 1086,
-				height: 1448,
-				alt: {
-					en: 'The back of the bag, with the flap neatly sewn on',
-					pt: 'A parte de trás da bolsa, com a pala cosida com cuidado',
-					ru: 'Обратная сторона сумочки с аккуратно пришитым клапаном',
-					uk: 'Зворотна сторона сумочки з акуратно пришитим клапаном'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'And here I am, looking at the finished piece...',
-					pt: 'E aqui estou eu, a olhar para a peça terminada...',
-					ru: 'И вот я смотрю на готовую работу...',
-					uk: 'І от я дивлюся на готову роботу...'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: '**Oh-la-la! The phone pouch is ready!** ❤️',
-					pt: '**Oh-la-la! A bolsa para telemóvel está pronta!** ❤️',
-					ru: '**Оля-ля! Сумочка для телефона готова!** ❤️',
-					uk: '**І Оля-ля! Сумочка для телефону готова!** ❤️'
-				}
-			},
-			{
-				type: 'h2',
-				text: {
-					en: 'A small bag with a lot of character',
-					pt: 'Uma bolsa pequena com muito carácter',
-					ru: 'Маленькая сумочка с большим характером',
-					uk: 'Маленька сумочка з великим характером'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'The result is a light, delicate, unusual little bag that combines lace beauty with practicality.',
-					pt: 'O resultado é uma bolsa leve, delicada e pouco comum, que junta a beleza do crochê com a praticidade.',
-					ru: 'Получилась лёгкая, нежная, необычная сумочка, в которой соединились кружевная красота и практичность.',
-					uk: 'Вийшла легка, нiжна, незвичайна сумочка, в якій поєдналися ажурна краса і практичність.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: '**Bag size - 21 × 21 cm. Strap length - 72 cm (along the full length of the cord).**',
-					pt: '**Tamanho da bolsa - 21 × 21 cm. Comprimento da alça - 72 cm (ao longo de todo o cordão).**',
-					ru: '**Размеры сумочки - 21 × 21 см. Длина ручки - 72 см (по всей длине шнура).**',
-					uk: '**Розміри сумочки - 21 × 21 см. Довжина ручки - 72 см (по всій довжині шнура).**'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "It's perfect for a walk, a summer getaway, meeting friends, or simply to add a little romance to an everyday look. And of course, a piece like this could make an unusual gift for someone close to you.",
-					pt: 'É perfeita para um passeio, uma escapadela de verão, um encontro com amigas, ou simplesmente para dar um toque de romantismo a um look do dia a dia. E claro, uma peça assim pode ser um presente original para alguém especial.',
-					ru: 'Она подойдёт для прогулки, летнего отдыха, встречи с подругами или просто для того, чтобы добавить немного романтики в повседневный образ. И, конечно, такая вещица может стать необычным подарком для близкого человека.',
-					uk: 'Вона підійде для прогулянки, літнього відпочинку, зустрічі з подругами або просто щоб додати трохи романтики у повсякденний образ. І звісно, така річ може стати незвичайним подарунком для близької людини.'
-				}
-			},
-			{
-				type: 'img',
-				src: '/images/journal/lace-phone-pouch/09-finished-bag-original.webp',
-				width: 1024,
-				height: 1536,
-				alt: {
-					en: 'The phone pouch out for a walk by the sea',
-					pt: 'A bolsa para telemóvel num passeio à beira-mar',
-					ru: 'Сумочка для телефона на прогулке у моря',
-					uk: 'Сумочка для телефону на прогулянці біля моря'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "But for me, the most interesting part of this story isn't even the finished bag - it's how one small idea gradually turned into another.",
-					pt: 'Mas, para mim, a parte mais interessante desta história não é a bolsa terminada - é a forma como uma pequena ideia se foi transformando noutra, pouco a pouco.',
-					ru: 'Но для меня самое интересное в этой истории даже не готовая сумочка, а то, как одна маленькая идея постепенно превращалась в другую.',
-					uk: 'Але для мене найцікавіше в цій історії навіть не готова сумочка, а те, як одна маленька ідея поступово перетворювалася на іншу.'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: "Because handmade craft isn't just about following a pattern. It's also the chance to invent, to change things, to try, sometimes to unravel and start again. And to feel enormous joy when what you imagined finally comes together!",
-					pt: 'Porque o trabalho manual não é só saber seguir um padrão. É também a oportunidade de inventar, alterar, experimentar, por vezes desfazer e começar de novo. E sentir uma enorme satisfação quando o que imaginámos finalmente resulta!',
-					ru: 'Ведь рукоделие - это не только умение вязать по схеме. Это ещё и возможность придумывать, изменять, пробовать, иногда распускать и начинать заново. И получать огромное удовольствие, когда задуманное наконец получается!',
-					uk: "Адже рукоділля - це не тільки вміння в'язати за схемою. Це ще й можливість вигадувати, змінювати, пробувати, іноді розпускати і починати знову. І отримувати величезне задоволення, коли задумане нарешті вдається!"
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: '**These are exactly the little creative adventures I love about my workshop, Larise.** 🌷',
-					pt: '**São exatamente estas pequenas aventuras criativas que adoro na minha oficina, Larise.** 🌷',
-					ru: '**Вот за такие маленькие творческие приключения я и люблю свою мастерскую Larise.** 🌷',
-					uk: '**Саме за такі маленькі творчі пригоди я і люблю свою майстерню Larise.** 🌷'
-				}
-			},
-			{
-				type: 'p',
-				text: {
-					en: 'You can see photos, details and availability of this bag in the catalogue.',
-					pt: 'Pode ver fotografias, características e disponibilidade desta bolsa no catálogo.',
-					ru: 'Посмотреть фотографии, характеристики и наличие этой сумочки можно в галерее.',
-					uk: 'Переглянути фотографії, характеристики та наявність цієї сумочки можна в каталозі.'
-				}
-			},
-			{
-				type: 'link',
-				path: '/products/lace-phone-pouch/',
-				text: {
-					en: 'View the bag →',
-					pt: 'Ver a bolsa →',
-					ru: 'Посмотреть сумочку →',
-					uk: 'Переглянути сумочку →'
 				}
 			}
 		]

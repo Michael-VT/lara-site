@@ -19,6 +19,11 @@
 	let body = $derived(post.body ?? []);
 	let firstImage = $derived(body.find((b) => b.type === 'img'));
 
+	/** @param {string | import('$lib/schemas/product.js').LocalizedText} src */
+	function imgSrc(src) {
+		return typeof src === 'string' ? src : localizeText(src, locale);
+	}
+
 	/** @param {string} iso */
 	function formatDate(iso) {
 		return new Intl.DateTimeFormat(locale, {
@@ -34,7 +39,7 @@
 		headline: title,
 		description: excerpt,
 		datePublished: post.date,
-		image: firstImage ? `${siteUrl}${firstImage.src}` : undefined,
+		image: firstImage ? `${siteUrl}${imgSrc(firstImage.src)}` : undefined,
 		author: { '@type': 'Person', name: siteName },
 		publisher: { '@id': `${siteUrl}/#organization` },
 		mainEntityOfPage: `${siteUrl}/${locale}/journal/${post.slug}/`
@@ -52,7 +57,7 @@
 <SeoHead
 	{title}
 	description={excerpt}
-	image={firstImage?.src}
+	image={firstImage ? imgSrc(firstImage.src) : undefined}
 	imageAlt={firstImage ? localizeText(firstImage.alt, locale) : undefined}
 	imageWidth={firstImage?.width}
 	imageHeight={firstImage?.height}
@@ -95,7 +100,7 @@
 					{#if block.linkPath}
 						<a href={toHref(`/${locale}${block.linkPath}`)}>
 							<img
-								src={block.src}
+								src={imgSrc(block.src)}
 								width={block.width}
 								height={block.height}
 								alt={localizeText(block.alt, locale)}
@@ -105,7 +110,7 @@
 						</a>
 					{:else}
 						<img
-							src={block.src}
+							src={imgSrc(block.src)}
 							width={block.width}
 							height={block.height}
 							alt={localizeText(block.alt, locale)}
